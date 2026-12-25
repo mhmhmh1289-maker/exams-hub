@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Growth &amp; Development: Toddler Stage | نمو الإنسان وتطوره: مرحلة الطفل الدارج</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        en: ['Inter', 'sans-serif'],
+                        ar: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', 'Cairo', sans-serif;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .font-ar { font-family: 'Cairo', sans-serif; }
+        .font-en { font-family: 'Inter', sans-serif; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.3s ease-out forwards;
+        }
+
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        .dark ::-webkit-scrollbar-thumb { background: #475569; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-white/85 dark:bg-slate-900/85 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-500 to-blue-600 flex items-center justify-center text-white shadow-md shrink-0">
+                    <!-- Medical Heart/Pulse Icon -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                    </svg>
+                </div>
+                <div class="leading-tight">
+                    <h1 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Human Growth &amp; Development: Toddler Stage</h1>
+                    <p class="text-xs font-ar text-teal-600 dark:text-teal-400 font-semibold" dir="rtl">نمو الإنسان وتطوره: مرحلة الطفل الدارج</p>
+                </div>
+            </div>
+
+            <!-- Dark / Light Mode Toggle -->
+            <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle Dark Mode"
+                class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+                <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                </svg>
+                <svg class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6 sm:py-8">
+
+        <!-- 1. WELCOME SCREEN -->
+        <section id="welcomeScreen" class="animate-fade-in max-w-2xl mx-auto">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl shadow-xl shadow-slate-200/60 dark:shadow-none border border-slate-200 dark:border-slate-800 overflow-hidden">
+                <div class="bg-gradient-to-br from-teal-600 via-teal-700 to-blue-700 p-6 sm:p-8 text-white text-center">
+                    <span class="inline-block px-3 py-1 rounded-full bg-white/20 backdrop-blur-sm text-xs font-semibold tracking-wide mb-3">
+                        Pediatric Nursing • Bilingual Quiz Portal
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">Human Growth &amp; Development: Toddler Stage</h2>
+                    <h3 class="text-xl sm:text-2xl font-ar font-bold text-teal-100" dir="rtl">نمو الإنسان وتطوره: مرحلة الطفل الدارج</h3>
+                </div>
+
+                <div class="p-6 sm:p-8 space-y-6">
+                    <div class="grid grid-cols-3 gap-3 text-center">
+                        <div class="p-3 sm:p-4 rounded-2xl bg-teal-50 dark:bg-teal-950/40 border border-teal-100 dark:border-teal-900/50">
+                            <div class="text-2xl font-extrabold text-teal-600 dark:text-teal-400">30</div>
+                            <div class="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Questions</div>
+                            <div class="text-xs font-ar text-slate-500 dark:text-slate-400">سؤال</div>
+                        </div>
+                        <div class="p-3 sm:p-4 rounded-2xl bg-blue-50 dark:bg-blue-950/40 border border-blue-100 dark:border-blue-900/50">
+                            <div class="text-2xl font-extrabold text-blue-600 dark:text-blue-400">4</div>
+                            <div class="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Options / Q</div>
+                            <div class="text-xs font-ar text-slate-500 dark:text-slate-400">اختيارات</div>
+                        </div>
+                        <div class="p-3 sm:p-4 rounded-2xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-100 dark:border-indigo-900/50">
+                            <div class="text-2xl font-extrabold text-indigo-600 dark:text-indigo-400">EN/AR</div>
+                            <div class="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Bilingual</div>
+                            <div class="text-xs font-ar text-slate-500 dark:text-slate-400">ثنائي اللغة</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 dark:bg-slate-800/60 rounded-2xl p-4 space-y-2 text-sm border border-slate-200/70 dark:border-slate-700/70">
+                        <p class="font-semibold text-slate-800 dark:text-slate-200 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+                            Excludes sections marked "محذوف" (toilet/bladder details, tantrums, accidents, and play stages).
+                        </p>
+                        <p class="font-ar text-slate-600 dark:text-slate-300 text-right" dir="rtl">
+                            • يستثني المواضيع المحذوفة (التحكم بالإخراج، نوبات الغضب، الحوادث، ومراحل اللعب) مع تصحيح فوري ومراجعة شاملة.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                        <button onclick="startQuiz(false)"
+                            class="flex-1 py-3.5 px-6 rounded-2xl bg-teal-600 hover:bg-teal-700 active:scale-[0.98] text-white font-bold shadow-lg shadow-teal-600/25 transition-all flex items-center justify-center gap-2">
+                            <span>Start Quiz</span>
+                            <span class="font-ar font-semibold">/ ابدأ الاختبار</span>
+                        </button>
+                        <button onclick="startQuiz(true)"
+                            class="py-3.5 px-5 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-semibold transition-all flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                            </svg>
+                            <span>Shuffle &amp; Start</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. INTERACTIVE QUIZ SCREEN -->
+        <section id="quizScreen" class="hidden space-y-5">
+            <!-- Top Progress Bar -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-sm">
+                    <div class="flex items-center gap-2">
+                        <span id="questionCounter" class="px-3 py-1 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-300 font-bold">
+                            Question 1 / 30
+                        </span>
+                        <span id="categoryBadge" class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold">
+                            Category
+                        </span>
+                    </div>
+                    <div class="flex items-center gap-3 text-xs font-bold">
+                        <span class="text-emerald-600 dark:text-emerald-400">✓ <span id="liveCorrect">0</span></span>
+                        <span class="text-rose-600 dark:text-rose-400">✗ <span id="liveWrong">0</span></span>
+                        <button onclick="finishQuiz()" class="px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white transition-colors">
+                            Finish / إنهاء
+                        </button>
+                    </div>
+                </div>
+                <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                    <div id="progressBar" class="h-full bg-gradient-to-r from-teal-500 to-blue-600 rounded-full transition-all duration-300" style="width: 3%"></div>
+                </div>
+            </div>
+
+            <!-- Question Card -->
+            <div id="questionCard" class="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-md animate-fade-in">
+                <div class="space-y-3 mb-6">
+                    <p id="qTextEn" class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-snug" dir="ltr"></p>
+                    <p id="qTextAr" class="text-lg sm:text-xl font-ar font-bold text-teal-700 dark:text-teal-300 leading-relaxed text-right border-r-4 border-teal-500 pr-3" dir="rtl"></p>
+                </div>
+
+                <div id="optionsContainer" class="space-y-3"></div>
+
+                <!-- Instant Explanation Box -->
+                <div id="explanationBox" class="hidden mt-6 p-4 rounded-2xl border transition-all">
+                    <div id="explanationHeader" class="font-bold text-sm mb-2 flex items-center gap-2"></div>
+                    <p id="expTextEn" class="text-sm text-slate-700 dark:text-slate-200 mb-1.5" dir="ltr"></p>
+                    <p id="expTextAr" class="text-sm font-ar text-slate-700 dark:text-slate-200 text-right" dir="rtl"></p>
+                </div>
+
+                <!-- Nav Buttons -->
+                <div class="flex items-center justify-between gap-3 mt-7 pt-5 border-t border-slate-100 dark:border-slate-800">
+                    <button id="prevBtn" onclick="prevQuestion()"
+                        class="px-4 sm:px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-sm transition-colors disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1.5">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
+                        <span>Previous</span>
+                    </button>
+
+                    <button id="nextBtn" onclick="nextQuestion()"
+                        class="px-5 sm:px-6 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm shadow-md shadow-teal-600/20 transition-colors flex items-center gap-1.5">
+                        <span id="nextBtnLabel">Next</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 30-Question Navigator Grid -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <h3 class="text-sm font-bold text-slate-700 dark:text-slate-300">
+                        Question Navigator <span class="font-ar text-slate-500 dark:text-slate-400">/ خريطة الأسئلة (30)</span>
+                    </h3>
+                    <div class="flex items-center gap-3 text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Correct</span>
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> Wrong</span>
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 dark:bg-slate-700"></span> Unanswered</span>
+                    </div>
+                </div>
+                <div id="navigatorGrid" class="grid grid-cols-6 sm:grid-cols-10 gap-2"></div>
+            </div>
+        </section>
+
+        <!-- 3. RESULTS & REVIEW SCREEN -->
+        <section id="resultsScreen" class="hidden space-y-6 animate-fade-in">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-lg text-center">
+                <div id="gradeBadge" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4"></div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-1">Quiz Completed!</h2>
+                <p class="text-lg font-ar font-bold text-teal-600 dark:text-teal-400 mb-6" dir="rtl">اكتمل الاختبار — ملخص النتيجة</p>
+
+                <div class="flex flex-wrap justify-center items-center gap-6 sm:gap-10 mb-7">
+                    <div class="w-28 h-28 rounded-full border-8 border-teal-500 flex flex-col items-center justify-center bg-teal-50 dark:bg-teal-950/40">
+                        <span id="scorePercent" class="text-3xl font-extrabold text-teal-700 dark:text-teal-300">0%</span>
+                        <span id="scoreFraction" class="text-xs font-bold text-slate-500 dark:text-slate-400">0 / 30</span>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div class="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-900/50 min-w-[78px]">
+                            <div id="resCorrect" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">0</div>
+                            <div class="text-xs font-semibold text-emerald-700 dark:text-emerald-300">Correct</div>
+                        </div>
+                        <div class="p-3 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900/50 min-w-[78px]">
+                            <div id="resWrong" class="text-2xl font-extrabold text-rose-600 dark:text-rose-400">0</div>
+                            <div class="text-xs font-semibold text-rose-700 dark:text-rose-300">Wrong</div>
+                        </div>
+                        <div class="p-3 rounded-2xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 min-w-[78px]">
+                            <div id="resUnanswered" class="text-2xl font-extrabold text-slate-600 dark:text-slate-300">0</div>
+                            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">Skipped</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-3">
+                    <button onclick="startQuiz(false)"
+                        class="px-6 py-3 rounded-2xl bg-teal-600 hover:bg-teal-700 text-white font-bold shadow-md shadow-teal-600/20 transition-all">
+                        Retake Quiz / إعادة الاختبار
+                    </button>
+                    <button onclick="startQuiz(true)"
+                        class="px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold shadow-md shadow-blue-600/20 transition-all">
+                        Shuffle Questions / خلط الأسئلة
+                    </button>
+                </div>
+            </div>
+
+            <!-- Answer Review -->
+            <div class="space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">
+                        Answer Review <span class="font-ar text-teal-600 dark:text-teal-400">/ مراجعة الأجوبة</span>
+                    </h3>
+                    <div class="flex bg-white dark:bg-slate-900 p-1 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm text-xs font-bold">
+                        <button onclick="filterReview('all')" id="filter-all" class="px-3 py-1.5 rounded-lg bg-teal-600 text-white transition-colors">All / الكل</button>
+                        <button onclick="filterReview('correct')" id="filter-correct" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Correct</button>
+                        <button onclick="filterReview('incorrect')" id="filter-incorrect" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Incorrect</button>
+                    </div>
+                </div>
+                <div id="reviewList" class="space-y-4"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-auto py-5 text-center text-xs text-slate-500 dark:text-slate-400 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+        <p class="font-semibold">Human Growth &amp; Development: Toddler Stage • Pediatric Nursing</p>
+        <p class="font-ar mt-0.5" dir="rtl">اختبار تفاعلي شامل (30 سؤال) — نمو الإنسان وتطوره: مرحلة الطفل الدارج (باستثناء المحذوف)</p>
+    </footer>
+
+    <script>
+        const ORIGINAL_QUESTIONS = [
+            {
+                category: "Toddler Age",
+                qEn: "What is the age range of the toddler stage, and how does growth change during this period?",
+                qAr: "ما هو العمر الزمني لمرحلة الطفل الدارج، وكيف يتغير النمو خلالها؟",
+                options: [
+                    { en: "1 to 3 years; growth slows considerably", ar: "من 1 إلى 3 سنوات؛ يتباطأ النمو بشكل كبير" },
+                    { en: "1 month to 1 year; growth is fastest", ar: "من شهر إلى سنة؛ النمو يكون الأسرع" },
+                    { en: "3 to 6 years; growth stops", ar: "من 3 إلى 6 سنوات؛ يتوقف النمو" },
+                    { en: "6 to 12 years; rapid skeletal growth", ar: "من 6 إلى 12 سنة؛ نمو هيكلي سريع" }
+                ],
+                answer: 0,
+                expEn: "Toddler stage is between 1 and 3 years of age, during which growth slows considerably.",
+                expAr: "تقع مرحلة الطفل الدارج بين عمر سنة وثلاث سنوات، ويتباطأ النمو خلالها بشكل كبير."
+            },
+            {
+                category: "Physical Growth",
+                qEn: "What is the toddler's average weight gain per year?",
+                qAr: "ما هو متوسط زيادة وزن الطفل الدارج في السنة؟",
+                options: [
+                    { en: "1.8 to 2.7 kg/year", ar: "1.8 إلى 2.7 كغم / سنة" },
+                    { en: "0.5 to 1.0 kg/year", ar: "0.5 إلى 1.0 كغم / سنة" },
+                    { en: "4.0 to 5.5 kg/year", ar: "4.0 إلى 5.5 كغم / سنة" },
+                    { en: "6.0 to 7.0 kg/year", ar: "6.0 إلى 7.0 كغم / سنة" }
+                ],
+                answer: 0,
+                expEn: "The toddler's average weight gain is 1.8 to 2.7 kg per year.",
+                expAr: "يبلغ متوسط زيادة وزن الطفل الدارج 1.8 إلى 2.7 كغم في السنة."
+            },
+            {
+                category: "Physical Growth",
+                qEn: "During 1–2 years, by how much does a toddler's height increase per month, and what is the annual increase?",
+                qAr: "خلال عمر 1–2 سنة، بكم يزداد طول الطفل شهرياً وما الزيادة السنوية؟",
+                options: [
+                    { en: "1 cm/month; about 10 to 12.5 cm/year", ar: "1 سم/شهر؛ نحو 10 إلى 12.5 سم/سنة" },
+                    { en: "3 cm/month; about 25 cm/year", ar: "3 سم/شهر؛ نحو 25 سم/سنة" },
+                    { en: "0.2 cm/month; about 3 cm/year", ar: "0.2 سم/شهر؛ نحو 3 سم/سنة" },
+                    { en: "5 cm/month; about 30 cm/year", ar: "5 سم/شهر؛ نحو 30 سم/سنة" }
+                ],
+                answer: 0,
+                expEn: "During 1–2 years, height increases by 1 cm/month, and total annual gain is about 10–12.5 cm/year.",
+                expAr: "خلال السنة الأولى إلى الثانية يزداد الطول 1 سم/شهر، وبنحو 10–12.5 سم في السنة."
+            },
+            {
+                category: "Head & Chest",
+                qEn: "How much does head circumference increase from 1 year to adult age, and how does chest circumference compare?",
+                qAr: "بكم يزداد محيط الرأس من عمر سنة حتى البلوغ، وكيف يقارن بمحيط الصدر؟",
+                options: [
+                    { en: "Increases 10 cm only; chest circumference exceeds head circumference", ar: "يزداد 10 سم فقط؛ ومحيط الصدر يتجاوز محيط الرأس" },
+                    { en: "Increases 25 cm; head always exceeds chest", ar: "يزداد 25 سم؛ والرأس يتجاوز الصدر دائماً" },
+                    { en: "Does not change after 1 year", ar: "لا يتغير بعد عمر سنة" },
+                    { en: "Decreases by 5 cm", ar: "ينقص بمقدار 5 سم" }
+                ],
+                answer: 0,
+                expEn: "The head increases 10 cm only from age 1 to adulthood, and chest circumference exceeds head circumference during toddler years.",
+                expAr: "لا يزداد محيط الرأس إلا 10 سم من عمر سنة حتى البلوغ، ويتجاوز محيط الصدر محيط الرأس."
+            },
+            {
+                category: "Teeth",
+                qEn: "How many temporary teeth does a toddler have at 2 years and at 30 months (2.5 years)?",
+                qAr: "كم سناً مؤقتاً (لبنياً) يكون لدى الطفل الدارج بعمر سنتين و30 شهراً؟",
+                options: [
+                    { en: "16 teeth at 2 years; 20 teeth at 30 months", ar: "16 سناً بعمر سنتين؛ 20 سناً بعمر 30 شهراً" },
+                    { en: "10 teeth at 2 years; 16 teeth at 30 months", ar: "10 أسنان بعمر سنتين؛ 16 سناً بعمر 30 شهراً" },
+                    { en: "20 teeth at 2 years; 32 teeth at 30 months", ar: "20 سناً بعمر سنتين؛ 32 سناً بعمر 30 شهراً" },
+                    { en: "8 teeth at 2 years; 12 teeth at 30 months", ar: "8 أسنان بعمر سنتين؛ 12 سناً بعمر 30 شهراً" }
+                ],
+                answer: 0,
+                expEn: "By 2 years of age, the toddler has 16 temporary teeth, and by 30 months (2.5 years), 20 teeth.",
+                expAr: "في عمر السنتين يكون لدى الطفل 16 سناً مؤقتاً، وفي عمر 30 شهراً 20 سناً."
+            },
+            {
+                category: "Motor Skills",
+                qEn: "Which of the following motor and self-care skills are acquired during the toddler stage?",
+                qAr: "أي من المهارات الحركية والعناية بالذات التالية تُكتسب في مرحلة الطفل الدارج؟",
+                options: [
+                    { en: "Walking, climbing, running, throwing balls, stacking blocks, turning knobs, using spoon & cup", ar: "المشي والتسلق والجري ورمي الكرات وتكديس المكعبات وتدوير المقابض واستخدام الملعقة والكوب" },
+                    { en: "Crawling only and inability to hold a cup", ar: "الزحف فقط وعدم القدرة على إمساك الكوب" },
+                    { en: "Reading fluently and tying shoelaces", ar: "القراءة بطلاقة وربط الحذاء" },
+                    { en: "Riding a bicycle without stabilizers", ar: "ركوب الدراجة بدون عجلات مساعدة" }
+                ],
+                answer: 0,
+                expEn: "Toddlers begin to walk, climb, run, throw balls, stack blocks, turn knobs, and use a spoon and cup.",
+                expAr: "يبدأ الطفل بالمشي والتسلق والجري ورمي الكرات وتكديس المكعبات وتدوير المقابض واستخدام الملعقة والكوب."
+            },
+            {
+                category: "Physiological Norms",
+                qEn: "What is the normal pulse rate (and average) for a toddler?",
+                qAr: "ما هو معدل النبض الطبيعي (والمتوسط) للطفل الدارج؟",
+                options: [
+                    { en: "80–130 beats/min (average 110/min)", ar: "80–130 نبضة/دقيقة (المتوسط 110/دقيقة)" },
+                    { en: "60–80 beats/min (average 70/min)", ar: "60–80 نبضة/دقيقة (المتوسط 70/دقيقة)" },
+                    { en: "140–180 beats/min (average 160/min)", ar: "140–180 نبضة/دقيقة (المتوسط 160/دقيقة)" },
+                    { en: "50–70 beats/min (average 60/min)", ar: "50–70 نبضة/دقيقة (المتوسط 60/دقيقة)" }
+                ],
+                answer: 0,
+                expEn: "Physiological growth notes toddler pulse as 80–130 beats/min (average 110/min).",
+                expAr: "النبض الطبيعي للطفل الدارج 80–130 نبضة/دقيقة والمتوسط 110/دقيقة."
+            },
+            {
+                category: "Physiological Norms",
+                qEn: "What is the normal respiration rate for a toddler?",
+                qAr: "ما هو معدل التنفس الطبيعي للطفل الدارج؟",
+                options: [
+                    { en: "20–30 breaths/min", ar: "20–30 نفساً/دقيقة" },
+                    { en: "12–16 breaths/min", ar: "12–16 نفساً/دقيقة" },
+                    { en: "40–60 breaths/min", ar: "40–60 نفساً/دقيقة" },
+                    { en: "10–14 breaths/min", ar: "10–14 نفساً/دقيقة" }
+                ],
+                answer: 0,
+                expEn: "Normal toddler respiration is 20–30 breaths/min.",
+                expAr: "معدل التنفس الطبيعي للطفل الدارج 20–30 نفساً/دقيقة."
+            },
+            {
+                category: "Cognitive Development",
+                qEn: "Up to 2 years of age, how does a toddler differentiate self from objects?",
+                qAr: "حتى عمر السنتين، كيف يميز الطفل الدارج نفسه عن الأشياء؟",
+                options: [
+                    { en: "Using senses and motor development", ar: "باستخدام حواسه ونموه الحركي" },
+                    { en: "Using abstract formal logic", ar: "باستخدام المنطق المجرد" },
+                    { en: "Using written essays", ar: "باستخدام التعبير الكتابي" },
+                    { en: "By memorizing calendars", ar: "بحفظ التقاويم" }
+                ],
+                answer: 0,
+                expEn: "Up to 2 years, the toddler uses senses and motor development to differentiate self from objects.",
+                expAr: "حتى عمر السنتين يستخدم الطفل حواسه ونموه الحركي ليميز نفسه عن الأشياء."
+            },
+            {
+                category: "Cognitive Development",
+                qEn: "From 2 to 3 years, the toddler is in which cognitive phase, and what trait remains prominent?",
+                qAr: "من عمر 2 إلى 3 سنوات يكون الطفل في أي مرحلة معرفية، وما السمة البارزة؟",
+                options: [
+                    { en: "Pre-conceptual phase (2–4 years); egocentric and cannot take others' viewpoints", ar: "مرحلة ما قبل المفاهيم (2–4 سنوات)؛ متمركز حول ذاته ولا يتبنى وجهة نظر الآخرين" },
+                    { en: "Formal operational phase; fully objective", ar: "مرحلة العمليات المجردة؛ موضوعي تماماً" },
+                    { en: "Sensorimotor phase; lacks any speech", ar: "المرحلة الحسية الحركية؛ يفتقر للكلام" },
+                    { en: "Concrete operational phase; masters conservation", ar: "مرحلة العمليات الملموسة؛ يتقن الحفظ" }
+                ],
+                answer: 0,
+                expEn: "From 2 to 3 years, the toddler is in the pre-conceptual phase (2–4 years) and remains egocentric.",
+                expAr: "من 2 إلى 3 سنوات يكون في مرحلة ما قبل المفاهيم (2–4 سنوات) ويبقى متمركزاً حول ذاته."
+            },
+            {
+                category: "Language & Cognition",
+                qEn: "Which statement accurately reflects language and cognitive understanding in toddlers?",
+                qAr: "أي عبارة تعكس بدقة الفهم اللغوي والمعرفي لدى الطفل الدارج؟",
+                options: [
+                    { en: "Understand more than they can say; learn names of body parts and objects", ar: "يفهم أكثر مما يستطيع قوله؛ ويتعلم أسماء أجزاء الجسم والأشياء" },
+                    { en: "Speak full paragraphs before understanding words", ar: "يتحدث بفقرات كاملة قبل فهم الكلمات" },
+                    { en: "Have an exact mastery of clocks and calendars", ar: "يتقن الساعة والتقويم بدقة" },
+                    { en: "Cannot recognize colors or sizes", ar: "لا يستطيع تمييز الألوان أو الأحجام" }
+                ],
+                answer: 0,
+                expEn: "Toddlers begin short sentences, understand more than they can say, and develop a vague sense of time, counting, colors, shapes, and sizes.",
+                expAr: "يبدأ بجمل قصيرة، ويفهم أكثر مما يقول، ولديه إحساس غامض بالوقت والعد والألوان والأشكال والأحجام."
+            },
+            {
+                category: "Emotional & Social",
+                qEn: "Which emotional and social characteristics describe a toddler?",
+                qAr: "أي من الخصائص العاطفية والاجتماعية التالية تصف الطفل الدارج؟",
+                options: [
+                    { en: "Very social yet egocentric, imitates parents, notices sex differences, has mood swings & fantasy life", ar: "اجتماعي لكنه متمركز حول ذاته، يقلد والديه، يلاحظ الفروق الجنسية، ولديه تقلبات مزاجية وعالم خيالي" },
+                    { en: "Completely indifferent to parents and peers", ar: "غير مبالٍ تماماً بالوالدين والأقران" },
+                    { en: "Zero frustration tolerance only in adolescence", ar: "انعدام الإحباط نهائياً" },
+                    { en: "No sense of self-worth", ar: "انعدام الإحساس بقيمة الذات" }
+                ],
+                answer: 0,
+                expEn: "Toddlers are social yet egocentric, imitate parents, know their sex, experience frustration/mood swings, develop self-worth, and may have a fantasy life.",
+                expAr: "الطفل الدارج اجتماعي ومتمركز حول ذاته، يقلد والديه، يعرف جنسه، وتحدث له تقلبات مزاجية وله عالم خيالي."
+            },
+            {
+                category: "Erikson Theory",
+                qEn: "According to Erikson, what is the toddler's developmental task, and what happens if they fail?",
+                qAr: "وفقاً لإريكسون، ما مهمة نمو الطفل الدارج، وماذا يحدث إذا فشل؟",
+                options: [
+                    { en: "Autonomy ('I can do it myself'); failure leads to shame and doubt", ar: "الاستقلالية ('أستطيع أن أفعلها بنفسي')؛ والفشل يؤدي للخجل والشك" },
+                    { en: "Initiative; failure leads to inferiority", ar: "المبادرة؛ والفشل يؤدي للنقص" },
+                    { en: "Trust; failure leads to role confusion", ar: "الثقة؛ والفشل يؤدي لتشتت الدور" },
+                    { en: "Identity; failure leads to stagnation", ar: "الهوية؛ والفشل يؤدي للركود" }
+                ],
+                answer: 0,
+                expEn: "Erikson's toddler stage centers on autonomy vs. shame and doubt.",
+                expAr: "يتمحور نمو الاستقلالية حول قدرة الطفل على التحكم، وإذا فشل ينمو لديه الشعور بالخجل والشك."
+            },
+            {
+                category: "Toddler Needs",
+                qEn: "How many hours of sleep do toddlers typically need?",
+                qAr: "كم ساعة نوم يحتاجها الطفل الدارج عادةً؟",
+                options: [
+                    { en: "12–14 hours", ar: "12–14 ساعة" },
+                    { en: "6–8 hours", ar: "6–8 ساعات" },
+                    { en: "18–20 hours", ar: "18–20 ساعة" },
+                    { en: "8–9 hours", ar: "8–9 ساعات" }
+                ],
+                answer: 0,
+                expEn: "Common toddler needs include sleep (12–14 hr), rest, and a quiet environment.",
+                expAr: "من الاحتياجات الشائعة للطفل الدارج النوم (12–14 ساعة) والراحة وبيئة هادئة."
+            },
+            {
+                category: "Toddler Needs",
+                qEn: "Which of the following is included among common toddler needs in the lecture?",
+                qAr: "أي مما يلي يُعد من الاحتياجات الشائعة للطفل الدارج في المحاضرة؟",
+                options: [
+                    { en: "Love & security, healthy nutrition, immunization, graded independence, playing, bathing & clothing", ar: "الحب والأمان، التغذية الصحية، التطعيم، الاستقلالية التدريجية، اللعب، الاستحمام والملابس" },
+                    { en: "Strict isolation from caregivers", ar: "العزل التام عن مقدمي الرعاية" },
+                    { en: "Eliminating immunization schedules", ar: "إلغاء جداول التطعيم" },
+                    { en: "Avoiding language exposure", ar: "تجنب التعرض للغة" }
+                ],
+                answer: 0,
+                expEn: "Common toddler needs include love/security, healthy nutrition, immunization, sleep, graded independence, play, bathing/clothing, and learning language.",
+                expAr: "تشمل الاحتياجات الحب والأمان، التغذية الصحية، التطعيم، النوم، الاستقلالية التدريجية، اللعب، الاستحمام، وتعلم اللغة."
+            },
+            {
+                category: "Negativism",
+                qEn: "How is 'negativism' defined in toddlers?",
+                qAr: "كيف تُعرّف السلبية (العناد - Negativism) لدى الطفل الدارج؟",
+                options: [
+                    { en: "Behavior extremely resistant to inner and outer stimulation, characterized by repeatedly saying 'No'", ar: "سلوك شديد المقاومة للمنبهات الداخلية والخارجية، ويتميز بتكرار قول 'لا'" },
+                    { en: "Complete inability to speak any word", ar: "عدم القدرة التامة على نطق أي كلمة" },
+                    { en: "Permanent hearing loss", ar: "فقدان دائم للسمع" },
+                    { en: "Excessive obedience to every command", ar: "طاعة مفرطة لكل أمر" }
+                ],
+                answer: 0,
+                expEn: "Negativism is extreme resistance to inner/outer stimulation, often marked by recurrent 'No'.",
+                expAr: "السلبية سلوك شديد المقاومة للمنبهات الداخلية والخارجية ويتميز بتكرار قول 'لا'."
+            },
+            {
+                category: "Negativism Management",
+                qEn: "Which measure is recommended for managing negativism in a toddler?",
+                qAr: "أي إجراء يُنصح به لتدبير السلبية (العناد) عند الطفل الدارج؟",
+                options: [
+                    { en: "Avoid punishment, minimize opportunities for 'No', involve in decision-making, partner in simple tasks", ar: "تجنب العقاب، تقليل فرص قول 'لا'، إشراكه في اتخاذ القرار، وجعله شريكاً في المهام البسيطة" },
+                    { en: "Use harsh physical punishment", ar: "استخدام العقاب البدني القاسي" },
+                    { en: "Ask only 'Yes/No' commands repeatedly", ar: "توجيه أوامر تحتمل نعم أو لا باستمرار" },
+                    { en: "Ignore all verbal attempts", ar: "تجاهل جميع المحاولات اللفظية" }
+                ],
+                answer: 0,
+                expEn: "Management of negativism includes avoiding punishment, minimizing 'No' opportunities, decision-making participation, and simple task partnership.",
+                expAr: "يشمل التدبير تجنب العقاب وتقليل فرص 'لا' وإشراكه في اتخاذ القرار وجعله شريكاً في المهام البسيطة."
+            },
+            {
+                category: "Behavioral Problems",
+                qEn: "Which behavioral problems are noted in the lecture alongside negativism?",
+                qAr: "أي المشكلات السلوكية ذُكرت في المحاضرة إلى جانب السلبية؟",
+                options: [
+                    { en: "Jealousy from another baby, ritualistic behavior, and power struggles", ar: "الغيرة من الطفل الآخر، السلوك الطقوسي (التكراري)، وصراعات السلطة" },
+                    { en: "Obsessive-compulsive disorder diagnosed at birth", ar: "الوسواس القهري المشخّص عند الولادة" },
+                    { en: "Schizophrenia", ar: "الفصام" },
+                    { en: "Aphasia", ar: "الحبسة الكلامية" }
+                ],
+                answer: 0,
+                expEn: "The lecture notes jealousy from another baby, ritualistic behavior, and power struggles between parent and child.",
+                expAr: "تذكر المحاضرة الغيرة من الرضيع الجديد، والسلوك الطقوسي، وصراعات السلطة."
+            },
+            {
+                category: "Power Struggles",
+                qEn: "At what age do toddlers typically outgrow power struggles, and what is a key management step?",
+                qAr: "في أي عمر يتجاوز الطفل عادةً صراعات السلطة، وما خطوة التدبير الأساسية؟",
+                options: [
+                    { en: "Outgrow by age 3; give choices instead of yes/no, divert attention, or use timeout/remove from conflict", ar: "يتجاوزها بعمر 3 سنوات؛ امنحه خيارات بدل نعم/لا، اصرف الانتباه، أو ضعه في وقت مستقطع" },
+                    { en: "Outgrow at age 15; win every argument", ar: "يتجاوزها بعمر 15؛ انتصر في كل جدال" },
+                    { en: "Never outgrow; lock in a dark room", ar: "لا يتجاوزها أبداً" },
+                    { en: "Outgrow at age 1; bribe with candy", ar: "يتجاوزها بعمر سنة" }
+                ],
+                answer: 0,
+                expEn: "Avoid power struggles (outgrown by age 3) by giving choices (not yes/no), diverting attention, and removing from conflict/timeout.",
+                expAr: "تُتجاوز صراعات السلطة بعمر 3 سنوات، ويُدار الأمر بمنح خيارات وصرف الانتباه أو الوقت المستقطع."
+            },
+            {
+                category: "Caregiving Guidelines",
+                qEn: "Which toy/activity matches a toddler's ability level in caregiving guidelines?",
+                qAr: "أي لعبة أو نشاط يناسب قدرات الطفل الدارج في إرشادات الرعاية؟",
+                options: [
+                    { en: "Puzzles, walks to explore surroundings, naming sensory objects, and reading/naming pictures", ar: "الأحاجي (البازل)، النزهات للاستكشاف، تسمية الأشياء الحسية، والقراءة وتسمية الصور" },
+                    { en: "Small detachable beads and sharp scissors", ar: "الخرز الصغير القابل للفصل والمقصات الحادة" },
+                    { en: "Complex board games for adults", ar: "ألعاب الطاولة المعقدة للكبار" },
+                    { en: "Silent confinement without interaction", ar: "العزل الصامت دون تفاعل" }
+                ],
+                answer: 0,
+                expEn: "Caregiving guidelines recommend puzzles, walks, naming sensory objects, reading/naming pictures, simple household tasks, and compliments.",
+                expAr: "تشمل الإرشادات البازل والنزهات وتسمية الأشياء والصور والمساعدة في المهام البسيطة والثناء."
+            },
+            {
+                category: "Caregiving Guidelines",
+                qEn: "How should caregivers respond to a toddler's accomplishments and good behavior?",
+                qAr: "كيف يجب أن يتفاعل مقدمو الرعاية مع إنجازات الطفل الدارج وسلوكه الجيد؟",
+                options: [
+                    { en: "Compliment their good behavior and accomplishments", ar: "الثناء على سلوكه الجيد وإنجازاته" },
+                    { en: "Withhold praise until adulthood", ar: "حجب المديح حتى البلوغ" },
+                    { en: "Criticize minor mistakes publicly", ar: "انتقاد الأخطاء البسيطة علناً" },
+                    { en: "Compare negatively with siblings", ar: "المقارنة السلبية مع الإخوة" }
+                ],
+                answer: 0,
+                expEn: "Guidelines emphasize complimenting toddlers on their good behavior and accomplishments.",
+                expAr: "تؤكد الإرشادات على الثناء على الطفل لسلوكه الجيد وإنجازاته."
+            },
+            {
+                category: "Nursing Interventions",
+                qEn: "Which of the following is part of the summary of nursing interventions for toddlers?",
+                qAr: "أي مما يلي يُعد ضمن ملخص التدخلات التمريضية للطفل الدارج؟",
+                options: [
+                    { en: "Encourage appropriate independent behavior, give short explanations, and provide rewards", ar: "تشجيع السلوك المستقل المناسب، تقديم شروحات قصيرة، وتقديم مكافآت" },
+                    { en: "Give long legalistic lectures on rules", ar: "إلقاء محاضرات طويلة ومعقدة" },
+                    { en: "Discourage all independence", ar: "تثبيط كل أشكال الاستقلالية" },
+                    { en: "Use threats to enforce compliance", ar: "استخدام التهديد لفرض الامتثال" }
+                ],
+                answer: 0,
+                expEn: "Nursing interventions include encouraging appropriate independent behavior, giving short explanations, and providing rewards.",
+                expAr: "تشمل التدخلات تشجيع الاستقلالية المناسبة وتقديم شروحات قصيرة ومكافآت."
+            },
+            {
+                category: "Developmental Milestones",
+                qEn: "Which milestone is listed in the summary of toddler developmental milestones?",
+                qAr: "أي معلم نمائي ورد في ملخص المعالم النمائية للطفل الدارج؟",
+                options: [
+                    { en: "Walks up and down stairs, kicks a ball, undresses self, scribbles, ~1000-word vocabulary", ar: "يصعد وينزل السلالم، يركل الكرة، يخلع ملابسه بنفسه، يخرش، ومفردات تبلغ 1000 كلمة" },
+                    { en: "Solves algebra equations", ar: "يحل معادلات جبرية" },
+                    { en: "Drives a vehicle", ar: "يقود مركبة" },
+                    { en: "Writes cursive paragraphs", ar: "يكتب فقرات متصلة" }
+                ],
+                answer: 0,
+                expEn: "Summary milestones include walking up/down stairs, kicking a ball, undressing self, scribbling, and a vocabulary of 1000 words with short sentences.",
+                expAr: "تشمل المعالم صعود ونزول السلالم وركل الكرة وخلع الملابس والخربشة ومفردات تبلغ 1000 كلمة."
+            },
+            {
+                category: "Physical Growth",
+                qEn: "How does bone and muscle development progress in the toddler stage?",
+                qAr: "كيف يتطور نمو العظام والعضلات في مرحلة الطفل الدارج؟",
+                options: [
+                    { en: "Strengthening of bones and muscles as the child grows taller and heavier", ar: "تقوي العظام والعضلات مع ازدياد طول الطفل ووزنه" },
+                    { en: "Loss of muscle mass", ar: "فقدان الكتلة العضلية" },
+                    { en: "Complete fusion of all long-bone growth plates", ar: "التحام كامل لصفائح النمو" },
+                    { en: "No change in musculoskeletal strength", ar: "عدم وجود تغير في القوة العضلية" }
+                ],
+                answer: 0,
+                expEn: "Toddlers grow rapidly in height/weight with strengthening of bones and muscles.",
+                expAr: "ينمو الطفل وتقوى العظام والعضلات."
+            },
+            {
+                category: "Cognitive Development",
+                qEn: "Which statement is true about a 2–3 year old's ability to take another person's perspective?",
+                qAr: "أي عبارة صحيحة حول قدرة الطفل بعمر 2–3 سنوات على تبني وجهة نظر الآخرين؟",
+                options: [
+                    { en: "Cannot easily take another person's point of view due to egocentrism", ar: "لا يستطيع بسهولة تبني وجهة نظر الآخرين بسبب التمركز حول الذات" },
+                    { en: "Fully adopts adult empathy in all situations", ar: "يتبنى تعاطف الكبار في كل المواقف" },
+                    { en: "Understands relativistic ethics", ar: "يفهم الأخلاقيات النسبية" },
+                    { en: "Prefers abstract debates", ar: "يفضل النقاشات المجردة" }
+                ],
+                answer: 0,
+                expEn: "In the pre-conceptual phase (2–4 years), the toddler is still egocentric and cannot take the point of view of others.",
+                expAr: "في مرحلة ما قبل المفاهيم يبقى الطفل متمركزاً حول ذاته ولا يستطيع تبني وجهة نظر الآخرين."
+            },
+            {
+                category: "Scope Exclusion",
+                qEn: "Which topic from the PDF lecture is marked 'محذوف' and excluded from this quiz?",
+                qAr: "أي موضوع من ملف المحاضرة كُتب عليه 'محذوف' واستُبعد من هذا الاختبار؟",
+                options: [
+                    { en: "Temper tantrums, common accidents/injuries, and play stages/table", ar: "نوبات الغضب، الحوادث والإصابات الشائعة، وجدول/مراحل اللعب" },
+                    { en: "Toddler weight and height gain", ar: "زيادة وزن وطول الطفل الدارج" },
+                    { en: "Erikson autonomy vs. shame and doubt", ar: "الاستقلالية مقابل الخجل والشك لإريكسون" },
+                    { en: "Negativism management", ar: "تدبير السلبية والعناد" }
+                ],
+                answer: 0,
+                expEn: "Sections marked 'محذوف' (bladder/bowel control details, temper tantrums, accidents/injuries, and types/stages of play) are excluded.",
+                expAr: "المواضيع الموسومة بـ 'محذوف' (التحكم بالإخراج، نوبات الغضب، الحوادث، ومراحل اللعب) مستبعدة."
+            },
+            {
+                category: "Caregiving Guidelines",
+                qEn: "What is an example of a simple household task suitable for involving a toddler?",
+                qAr: "ما مثال على مهمة منزلية بسيطة مناسبة لإشراك الطفل الدارج؟",
+                options: [
+                    { en: "Helping with simple household tasks under supervision", ar: "المساعدة في المهام المنزلية البسيطة تحت الإشراف" },
+                    { en: "Operating kitchen stoves independently", ar: "تشغيل مواقد المطبخ بشكل مستقل" },
+                    { en: "Carrying boiling water", ar: "حمل الماء المغلي" },
+                    { en: "Handling bleach bottles", ar: "التعامل مع عبوات المبيضات" }
+                ],
+                answer: 0,
+                expEn: "Guidelines encourage letting the child help with simple household tasks appropriate to their level.",
+                expAr: "تنص الإرشادات على السماح للطفل بالمساعدة في المهام المنزلية البسيطة."
+            },
+            {
+                category: "Language & Cognition",
+                qEn: "By the summary of developmental milestones, roughly how large is a toddler's vocabulary?",
+                qAr: "بحسب ملخص المعالم النمائية، كم تبلغ حصيلة مفردات الطفل الدارج تقريباً؟",
+                options: [
+                    { en: "About 1000 words, used in short sentences", ar: "نحو 1000 كلمة تُستخدم في جمل قصيرة" },
+                    { en: "About 5 words only", ar: "نحو 5 كلمات فقط" },
+                    { en: "About 10,000 words in essays", ar: "نحو 10,000 كلمة في مقالات" },
+                    { en: "Zero spoken words", ar: "صفر كلمات منطوقة" }
+                ],
+                answer: 0,
+                expEn: "The summary notes a vocabulary of 1000 words and use of short sentences.",
+                expAr: "يذكر الملخص أن لديه مفردات تبلغ 1000 كلمة ويستخدم جملاً قصيرة."
+            },
+            {
+                category: "Emotional & Social",
+                qEn: "Which statement is true regarding sex awareness in the toddler stage?",
+                qAr: "أي عبارة صحيحة فيما يتعلق بالوعي بالجنس في مرحلة الطفل الدارج؟",
+                options: [
+                    { en: "Notice sex differences and know their own sex", ar: "يلاحظ الفروق بين الجنسين ويعرف جنسه" },
+                    { en: "Cannot notice any differences until puberty", ar: "لا يلاحظ أي فروق حتى البلوغ" },
+                    { en: "Understand reproductive biology", ar: "يفهم البيولوجيا التناسلية" },
+                    { en: "Show no curiosity about themselves", ar: "لا يبدي أي فضول تجاه نفسه" }
+                ],
+                answer: 0,
+                expEn: "Emotional and social development notes that toddlers notice sex differences and know their own sex.",
+                expAr: "يلاحظ الطفل الدارج الفروق بين الجنسين ويعرف جنسه."
+            }
+        ];
+
+        let questions = [];
+        let userAnswers = [];
+        let currentIndex = 0;
+
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+
+        function toggleTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            localStorage.theme = isDark ? 'dark' : 'light';
+        }
+
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        function startQuiz(shouldShuffle) {
+            questions = shouldShuffle ? shuffleArray(ORIGINAL_QUESTIONS) : [...ORIGINAL_QUESTIONS];
+            userAnswers = new Array(questions.length).fill(null);
+            currentIndex = 0;
+
+            document.getElementById('welcomeScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.add('hidden');
+            document.getElementById('quizScreen').classList.remove('hidden');
+
+            renderNavigator();
+            renderQuestion();
+            updateLiveStats();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderQuestion() {
+            const q = questions[currentIndex];
+            const selected = userAnswers[currentIndex];
+            const isAnswered = selected !== null;
+
+            document.getElementById('questionCounter').textContent = `Question ${currentIndex + 1} / ${questions.length}`;
+            document.getElementById('categoryBadge').textContent = q.category;
+            document.getElementById('progressBar').style.width = `${((currentIndex + 1) / questions.length) * 100}%`;
+
+            const card = document.getElementById('questionCard');
+            card.classList.remove('animate-fade-in');
+            void card.offsetWidth;
+            card.classList.add('animate-fade-in');
+
+            document.getElementById('qTextEn').textContent = `${currentIndex + 1}. ${q.qEn}`;
+            document.getElementById('qTextAr').textContent = q.qAr;
+
+            const letters = ['A', 'B', 'C', 'D'];
+            const container = document.getElementById('optionsContainer');
+            container.innerHTML = '';
+
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.disabled = isAnswered;
+
+                let stateClasses = 'bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700 hover:border-teal-400 dark:hover:border-teal-500 hover:bg-teal-50/50 dark:hover:bg-teal-950/30 text-slate-800 dark:text-slate-100';
+                let badgeClasses = 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-300 dark:border-slate-600';
+
+                if (isAnswered) {
+                    if (idx === q.answer) {
+                        stateClasses = 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-500 text-emerald-900 dark:text-emerald-200 ring-1 ring-emerald-500';
+                        badgeClasses = 'bg-emerald-500 text-white border-emerald-500';
+                    } else if (idx === selected && idx !== q.answer) {
+                        stateClasses = 'bg-rose-50 dark:bg-rose-950/50 border-rose-500 text-rose-900 dark:text-rose-200 ring-1 ring-rose-500';
+                        badgeClasses = 'bg-rose-500 text-white border-rose-500';
+                    } else {
+                        stateClasses = 'bg-slate-50/60 dark:bg-slate-800/30 border-slate-200 dark:border-slate-800 opacity-60 text-slate-500 dark:text-slate-400';
+                    }
+                }
+
+                btn.className = `w-full text-left p-3.5 sm:p-4 rounded-2xl border-2 transition-all flex items-start gap-3 ${stateClasses} ${isAnswered ? 'cursor-default' : 'cursor-pointer active:scale-[0.99]'}`;
+                btn.onclick = () => selectAnswer(idx);
+
+                btn.innerHTML = `
+                    <span class="w-8 h-8 rounded-xl border font-bold text-sm flex items-center justify-center shrink-0 mt-0.5 transition-colors ${badgeClasses}">
+                        ${letters[idx]}
+                    </span>
+                    <div class="flex-1 min-w-0 space-y-1">
+                        <div class="text-sm sm:text-base font-semibold leading-snug" dir="ltr">${opt.en}</div>
+                        <div class="text-sm sm:text-base font-ar font-semibold opacity-90 text-right leading-snug" dir="rtl">${opt.ar}</div>
+                    </div>
+                `;
+                container.appendChild(btn);
+            });
+
+            const expBox = document.getElementById('explanationBox');
+            if (isAnswered) {
+                const isCorrect = selected === q.answer;
+                expBox.classList.remove('hidden');
+                expBox.className = `mt-6 p-4 rounded-2xl border ${
+                    isCorrect
+                        ? 'bg-emerald-50/80 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800'
+                        : 'bg-rose-50/80 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800'
+                }`;
+                document.getElementById('explanationHeader').innerHTML = isCorrect
+                    ? `<span class="text-emerald-700 dark:text-emerald-300">✓ Correct Answer! / إجابة صحيحة</span>`
+                    : `<span class="text-rose-700 dark:text-rose-300">✗ Incorrect — Correct option is (${letters[q.answer]}) / إجابة خاطئة</span>`;
+                document.getElementById('expTextEn').textContent = q.expEn;
+                document.getElementById('expTextAr').textContent = q.expAr;
+            } else {
+                expBox.classList.add('hidden');
+            }
+
+            document.getElementById('prevBtn').disabled = currentIndex === 0;
+            document.getElementById('nextBtnLabel').textContent = currentIndex === questions.length - 1 ? 'Finish Quiz' : 'Next';
+            renderNavigator();
+        }
+
+        function selectAnswer(optionIdx) {
+            if (userAnswers[currentIndex] !== null) return;
+            userAnswers[currentIndex] = optionIdx;
+            updateLiveStats();
+            renderQuestion();
+        }
+
+        function updateLiveStats() {
+            let correct = 0, wrong = 0;
+            userAnswers.forEach((ans, idx) => {
+                if (ans === null) return;
+                if (ans === questions[idx].answer) correct++;
+                else wrong++;
+            });
+            document.getElementById('liveCorrect').textContent = correct;
+            document.getElementById('liveWrong').textContent = wrong;
+        }
+
+        function renderNavigator() {
+            const grid = document.getElementById('navigatorGrid');
+            grid.innerHTML = '';
+            questions.forEach((q, idx) => {
+                const ans = userAnswers[idx];
+                let classes = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700';
+
+                if (ans !== null) {
+                    classes = ans === q.answer
+                        ? 'bg-emerald-500 text-white border-emerald-600'
+                        : 'bg-rose-500 text-white border-rose-600';
+                }
+                if (idx === currentIndex) {
+                    classes += ' ring-2 ring-offset-2 ring-teal-500 dark:ring-offset-slate-900 font-extrabold';
+                }
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = idx + 1;
+                btn.className = `h-9 rounded-xl border text-xs font-bold transition-all hover:scale-105 ${classes}`;
+                btn.onclick = () => {
+                    currentIndex = idx;
+                    renderQuestion();
+                };
+                grid.appendChild(btn);
+            });
+        }
+
+        function prevQuestion() {
+            if (currentIndex > 0) {
+                currentIndex--;
+                renderQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentIndex < questions.length - 1) {
+                currentIndex++;
+                renderQuestion();
+            } else {
+                finishQuiz();
+            }
+        }
+
+        function finishQuiz() {
+            let correct = 0, wrong = 0, unanswered = 0;
+            questions.forEach((q, idx) => {
+                const ans = userAnswers[idx];
+                if (ans === null) unanswered++;
+                else if (ans === q.answer) correct++;
+                else wrong++;
+            });
+
+            const pct = Math.round((correct / questions.length) * 100);
+            document.getElementById('scorePercent').textContent = `${pct}%`;
+            document.getElementById('scoreFraction').textContent = `${correct} / ${questions.length}`;
+            document.getElementById('resCorrect').textContent = correct;
+            document.getElementById('resWrong').textContent = wrong;
+            document.getElementById('resUnanswered').textContent = unanswered;
+
+            const badge = document.getElementById('gradeBadge');
+            if (pct >= 90) {
+                badge.textContent = '★ Excellent / امتياز';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300';
+            } else if (pct >= 80) {
+                badge.textContent = '✓ Very Good / جيد جداً';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-teal-100 text-teal-800 dark:bg-teal-900/50 dark:text-teal-300';
+            } else if (pct >= 60) {
+                badge.textContent = 'Good / جيد';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-300';
+            } else {
+                badge.textContent = 'Keep Reviewing / حاول مجدداً للمراجعة';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300';
+            }
+
+            document.getElementById('quizScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.remove('hidden');
+            filterReview('all');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function filterReview(type) {
+            ['all', 'correct', 'incorrect'].forEach(t => {
+                const el = document.getElementById(`filter-${t}`);
+                el.className = t === type
+                    ? 'px-3 py-1.5 rounded-lg bg-teal-600 text-white transition-colors'
+                    : 'px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
+            });
+
+            const list = document.getElementById('reviewList');
+            list.innerHTML = '';
+            const letters = ['A', 'B', 'C', 'D'];
+            let count = 0;
+
+            questions.forEach((q, idx) => {
+                const ans = userAnswers[idx];
+                const isCorrect = ans === q.answer;
+                if (type === 'correct' && !isCorrect) return;
+                if (type === 'incorrect' && isCorrect) return;
+                count++;
+
+                const card = document.createElement('div');
+                card.className = `bg-white dark:bg-slate-900 rounded-2xl p-5 border shadow-sm ${
+                    isCorrect ? 'border-emerald-200 dark:border-emerald-900/60' : 'border-rose-200 dark:border-rose-900/60'
+                }`;
+
+                const userText = ans !== null
+                    ? `<span class="font-bold">(${letters[ans]})</span> ${q.options[ans].en} — <span class="font-ar">${q.options[ans].ar}</span>`
+                    : `<span class="italic opacity-75">Not answered / لم يُجب</span>`;
+
+                card.innerHTML = `
+                    <div class="flex items-start justify-between gap-3 mb-3">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${
+                            isCorrect
+                                ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300'
+                                : 'bg-rose-100 text-rose-800 dark:bg-rose-900/50 dark:text-rose-300'
+                        }">
+                            Q${idx + 1} • ${isCorrect ? 'Correct' : (ans === null ? 'Skipped' : 'Wrong')}
+                        </span>
+                        <span class="text-xs font-semibold text-slate-400">${q.category}</span>
+                    </div>
+
+                    <p class="font-bold text-slate-900 dark:text-white mb-1">${q.qEn}</p>
+                    <p class="font-ar font-bold text-teal-700 dark:text-teal-300 text-right mb-4" dir="rtl">${q.qAr}</p>
+
+                    <div class="space-y-2 text-sm">
+                        <div class="p-3 rounded-xl ${isCorrect ? 'bg-emerald-50 dark:bg-emerald-950/30 text-emerald-900 dark:text-emerald-200' : 'bg-rose-50 dark:bg-rose-950/30 text-rose-900 dark:text-rose-200'}">
+                            <div class="text-xs font-bold opacity-75 mb-0.5">Your Answer / إجابتك:</div>
+                            <div>${userText}</div>
+                        </div>
+
+                        ${!isCorrect ? `
+                        <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 text-emerald-900 dark:text-emerald-200">
+                            <div class="text-xs font-bold opacity-75 mb-0.5">Correct Answer / الإجابة الصحيحة:</div>
+                            <div><span class="font-bold">(${letters[q.answer]})</span> ${q.options[q.answer].en} — <span class="font-ar">${q.options[q.answer].ar}</span></div>
+                        </div>` : ''}
+
+                        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700/70">
+                            <div class="text-xs font-bold text-slate-500 dark:text-slate-400 mb-1">Explanation / الشرح:</div>
+                            <p class="mb-1">${q.expEn}</p>
+                            <p class="font-ar text-right" dir="rtl">${q.expAr}</p>
+                        </div>
+                    </div>
+                `;
+                list.appendChild(card);
+            });
+
+            if (count === 0) {
+                list.innerHTML = `<div class="text-center py-8 text-slate-500 dark:text-slate-400 font-semibold">No questions match this filter. / لا توجد أسئلة مطابقة لهذا الفلتر.</div>`;
+            }
+        }
+    </script>
+</body>
+</html>

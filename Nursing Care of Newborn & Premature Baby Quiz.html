@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nursing Care of Newborn &amp; Premature Baby Quiz | اختبار الرعاية التمريضية لحديثي الولادة</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        en: ['Inter', 'sans-serif'],
+                        ar: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', 'Cairo', sans-serif;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .font-ar { font-family: 'Cairo', sans-serif; }
+        .font-en { font-family: 'Inter', sans-serif; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.3s ease-out forwards;
+        }
+
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        .dark ::-webkit-scrollbar-thumb { background: #475569; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-white/85 dark:bg-slate-900/85 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-500 to-blue-600 flex items-center justify-center text-white shadow-md shrink-0">
+                    <!-- Medical Heart/Pulse Icon -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                    </svg>
+                </div>
+                <div class="leading-tight">
+                    <h1 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Nursing Care of Newborn &amp; Premature Baby</h1>
+                    <p class="text-xs font-ar text-teal-600 dark:text-teal-400 font-semibold" dir="rtl">اختبار الرعاية التمريضية لحديثي الولادة والطفل الخديج • المحاضرة الثانية</p>
+                </div>
+            </div>
+
+            <!-- Dark / Light Mode Toggle -->
+            <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle Dark Mode"
+                class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+                <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                </svg>
+                <svg class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6 sm:py-8">
+
+        <!-- 1. WELCOME SCREEN -->
+        <section id="welcomeScreen" class="animate-fade-in max-w-2xl mx-auto">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl shadow-xl shadow-slate-200/60 dark:shadow-none border border-slate-200 dark:border-slate-800 overflow-hidden">
+                <div class="bg-gradient-to-br from-teal-600 via-teal-700 to-blue-700 p-6 sm:p-8 text-white text-center">
+                    <span class="inline-block px-3 py-1 rounded-full bg-white/20 backdrop-blur-sm text-xs font-semibold tracking-wide mb-3">
+                        Growth &amp; Development • Practical • Second Lecture
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">Nursing Care of Newborn &amp; Premature Baby Quiz</h2>
+                    <h3 class="text-lg sm:text-xl font-ar font-bold text-teal-100" dir="rtl">اختبار الرعاية التمريضية لحديثي الولادة والطفل الخديج - المحاضرة الثانية</h3>
+                </div>
+
+                <div class="p-6 sm:p-8 space-y-6">
+                    <div class="grid grid-cols-3 gap-3 text-center">
+                        <div class="p-3 sm:p-4 rounded-2xl bg-teal-50 dark:bg-teal-950/40 border border-teal-100 dark:border-teal-900/50">
+                            <div class="text-2xl font-extrabold text-teal-600 dark:text-teal-400">30</div>
+                            <div class="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Questions</div>
+                            <div class="text-xs font-ar text-slate-500 dark:text-slate-400">سؤال</div>
+                        </div>
+                        <div class="p-3 sm:p-4 rounded-2xl bg-blue-50 dark:bg-blue-950/40 border border-blue-100 dark:border-blue-900/50">
+                            <div class="text-2xl font-extrabold text-blue-600 dark:text-blue-400">4</div>
+                            <div class="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Options / Q</div>
+                            <div class="text-xs font-ar text-slate-500 dark:text-slate-400">اختيارات</div>
+                        </div>
+                        <div class="p-3 sm:p-4 rounded-2xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-100 dark:border-indigo-900/50">
+                            <div class="text-2xl font-extrabold text-indigo-600 dark:text-indigo-400">EN/AR</div>
+                            <div class="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Bilingual</div>
+                            <div class="text-xs font-ar text-slate-500 dark:text-slate-400">ثنائي اللغة</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 dark:bg-slate-800/60 rounded-2xl p-4 space-y-2 text-sm border border-slate-200/70 dark:border-slate-700/70">
+                        <p class="font-semibold text-slate-800 dark:text-slate-200 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+                            Instant green/red feedback with bilingual explanations &amp; answer review.
+                        </p>
+                        <p class="font-ar text-slate-600 dark:text-slate-300 text-right" dir="rtl">
+                            • تصحيح فوري بالأخضر والأحمر مع شرح مبسط باللغتين ومراجعة شاملة لجميع الأجوبة.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                        <button onclick="startQuiz(false)"
+                            class="flex-1 py-3.5 px-6 rounded-2xl bg-teal-600 hover:bg-teal-700 active:scale-[0.98] text-white font-bold shadow-lg shadow-teal-600/25 transition-all flex items-center justify-center gap-2">
+                            <span>Start Quiz</span>
+                            <span class="font-ar font-semibold">/ ابدأ الاختبار</span>
+                        </button>
+                        <button onclick="startQuiz(true)"
+                            class="py-3.5 px-5 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-semibold transition-all flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                            </svg>
+                            <span>Shuffle &amp; Start</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. INTERACTIVE QUIZ SCREEN -->
+        <section id="quizScreen" class="hidden space-y-5">
+            <!-- Top Progress Bar -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-sm">
+                    <div class="flex items-center gap-2">
+                        <span id="questionCounter" class="px-3 py-1 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-300 font-bold">
+                            Question 1 / 30
+                        </span>
+                        <span id="categoryBadge" class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold">
+                            Category
+                        </span>
+                    </div>
+                    <div class="flex items-center gap-3 text-xs font-bold">
+                        <span class="text-emerald-600 dark:text-emerald-400">✓ <span id="liveCorrect">0</span></span>
+                        <span class="text-rose-600 dark:text-rose-400">✗ <span id="liveWrong">0</span></span>
+                        <button onclick="finishQuiz()" class="px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white transition-colors">
+                            Finish / إنهاء
+                        </button>
+                    </div>
+                </div>
+                <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                    <div id="progressBar" class="h-full bg-gradient-to-r from-teal-500 to-blue-600 rounded-full transition-all duration-300" style="width: 3%"></div>
+                </div>
+            </div>
+
+            <!-- Question Card -->
+            <div id="questionCard" class="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-md animate-fade-in">
+                <div class="space-y-3 mb-6">
+                    <p id="qTextEn" class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-snug" dir="ltr"></p>
+                    <p id="qTextAr" class="text-lg sm:text-xl font-ar font-bold text-teal-700 dark:text-teal-300 leading-relaxed text-right border-r-4 border-teal-500 pr-3" dir="rtl"></p>
+                </div>
+
+                <div id="optionsContainer" class="space-y-3"></div>
+
+                <!-- Instant Explanation Box -->
+                <div id="explanationBox" class="hidden mt-6 p-4 rounded-2xl border transition-all">
+                    <div id="explanationHeader" class="font-bold text-sm mb-2 flex items-center gap-2"></div>
+                    <p id="expTextEn" class="text-sm text-slate-700 dark:text-slate-200 mb-1.5" dir="ltr"></p>
+                    <p id="expTextAr" class="text-sm font-ar text-slate-700 dark:text-slate-200 text-right" dir="rtl"></p>
+                </div>
+
+                <!-- Nav Buttons -->
+                <div class="flex items-center justify-between gap-3 mt-7 pt-5 border-t border-slate-100 dark:border-slate-800">
+                    <button id="prevBtn" onclick="prevQuestion()"
+                        class="px-4 sm:px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-sm transition-colors disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1.5">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
+                        <span>Previous</span>
+                    </button>
+
+                    <button id="nextBtn" onclick="nextQuestion()"
+                        class="px-5 sm:px-6 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm shadow-md shadow-teal-600/20 transition-colors flex items-center gap-1.5">
+                        <span id="nextBtnLabel">Next</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 30-Question Navigator Grid -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <h3 class="text-sm font-bold text-slate-700 dark:text-slate-300">
+                        Question Navigator <span class="font-ar text-slate-500 dark:text-slate-400">/ خريطة الأسئلة (30)</span>
+                    </h3>
+                    <div class="flex items-center gap-3 text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Correct</span>
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> Wrong</span>
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 dark:bg-slate-700"></span> Unanswered</span>
+                    </div>
+                </div>
+                <div id="navigatorGrid" class="grid grid-cols-6 sm:grid-cols-10 gap-2"></div>
+            </div>
+        </section>
+
+        <!-- 3. RESULTS & REVIEW SCREEN -->
+        <section id="resultsScreen" class="hidden space-y-6 animate-fade-in">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-lg text-center">
+                <div id="gradeBadge" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4"></div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-1">Quiz Completed!</h2>
+                <p class="text-lg font-ar font-bold text-teal-600 dark:text-teal-400 mb-6" dir="rtl">اكتمل الاختبار — ملخص النتيجة</p>
+
+                <div class="flex flex-wrap justify-center items-center gap-6 sm:gap-10 mb-7">
+                    <div class="w-28 h-28 rounded-full border-8 border-teal-500 flex flex-col items-center justify-center bg-teal-50 dark:bg-teal-950/40">
+                        <span id="scorePercent" class="text-3xl font-extrabold text-teal-700 dark:text-teal-300">0%</span>
+                        <span id="scoreFraction" class="text-xs font-bold text-slate-500 dark:text-slate-400">0 / 30</span>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div class="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-900/50 min-w-[78px]">
+                            <div id="resCorrect" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">0</div>
+                            <div class="text-xs font-semibold text-emerald-700 dark:text-emerald-300">Correct</div>
+                        </div>
+                        <div class="p-3 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900/50 min-w-[78px]">
+                            <div id="resWrong" class="text-2xl font-extrabold text-rose-600 dark:text-rose-400">0</div>
+                            <div class="text-xs font-semibold text-rose-700 dark:text-rose-300">Wrong</div>
+                        </div>
+                        <div class="p-3 rounded-2xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 min-w-[78px]">
+                            <div id="resUnanswered" class="text-2xl font-extrabold text-slate-600 dark:text-slate-300">0</div>
+                            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">Skipped</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-3">
+                    <button onclick="startQuiz(false)"
+                        class="px-6 py-3 rounded-2xl bg-teal-600 hover:bg-teal-700 text-white font-bold shadow-md shadow-teal-600/20 transition-all">
+                        Retake Quiz / إعادة الاختبار
+                    </button>
+                    <button onclick="startQuiz(true)"
+                        class="px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold shadow-md shadow-blue-600/20 transition-all">
+                        Shuffle Questions / خلط الأسئلة
+                    </button>
+                </div>
+            </div>
+
+            <!-- Answer Review -->
+            <div class="space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">
+                        Answer Review <span class="font-ar text-teal-600 dark:text-teal-400">/ مراجعة الأجوبة</span>
+                    </h3>
+                    <div class="flex bg-white dark:bg-slate-900 p-1 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm text-xs font-bold">
+                        <button onclick="filterReview('all')" id="filter-all" class="px-3 py-1.5 rounded-lg bg-teal-600 text-white transition-colors">All / الكل</button>
+                        <button onclick="filterReview('correct')" id="filter-correct" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Correct</button>
+                        <button onclick="filterReview('incorrect')" id="filter-incorrect" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Incorrect</button>
+                    </div>
+                </div>
+                <div id="reviewList" class="space-y-4"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-auto py-5 text-center text-xs text-slate-500 dark:text-slate-400 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+        <p class="font-semibold">Growth &amp; Development • Second Lecture • Practical | Nursing Care of Newborn</p>
+        <p class="font-ar mt-0.5" dir="rtl">اختبار تفاعلي شامل (30 سؤال) — الرعاية التمريضية لحديثي الولادة والطفل الخديج</p>
+    </footer>
+
+    <script>
+        const ORIGINAL_QUESTIONS = [
+            {
+                category: "Preterm Definition",
+                qEn: "What is the definition of a premature (preterm) baby?",
+                qAr: "ما هو تعريف الطفل الخديج (المبتسر)؟",
+                options: [
+                    { en: "Born after 42 weeks of pregnancy", ar: "يولد بعد الأسبوع 42 من الحمل" },
+                    { en: "Born before the 37th week of pregnancy", ar: "يولد قبل الأسبوع 37 من الحمل" },
+                    { en: "Born between 37 and 42 weeks of pregnancy", ar: "يولد بين الأسبوع 37 و 42 من الحمل" },
+                    { en: "Born weighing over 2,500g", ar: "يولد بوزن أكثر من 2500 غرام" }
+                ],
+                answer: 1,
+                expEn: "A premature baby is defined as one born before the 37th completed week of pregnancy.",
+                expAr: "يُعرف الطفل الخديج بأنه الطفل الذي يولد قبل الأسبوع السابع والثلاثين من الحمل."
+            },
+            {
+                category: "Gestational Age",
+                qEn: "Which gestational age range defines a \"Moderate or Late preterm\" infant?",
+                qAr: "أي نطاق من عمر الحمل يحدد الخداج المتوسط أو المتأخر؟",
+                options: [
+                    { en: "Less than 28 weeks", ar: "أقل من 28 أسبوعاً" },
+                    { en: "28 to less than 32 weeks", ar: "من 28 إلى أقل من 32 أسبوعاً" },
+                    { en: "32 to less than 37 weeks", ar: "من 32 إلى أقل من 37 أسبوعاً" },
+                    { en: "37 to 42 weeks", ar: "من 37 إلى 42 أسبوعاً" }
+                ],
+                answer: 2,
+                expEn: "Moderate or late preterm is defined as 32 to <37 weeks of gestation.",
+                expAr: "يُعرّف الخداج المتوسط أو المتأخر من 32 إلى أقل من 37 أسبوعاً."
+            },
+            {
+                category: "Gestational Age",
+                qEn: "A baby born between 28 and less than 32 weeks of gestation is classified as:",
+                qAr: "الطفل المولود بين 28 وأقل من 32 أسبوعاً يُصنف ضمن:",
+                options: [
+                    { en: "Extremely preterm", ar: "الخداج الشديد للغاية" },
+                    { en: "Very preterm", ar: "الخداج الشديد" },
+                    { en: "Moderate preterm", ar: "الخداج المتوسط" },
+                    { en: "Late preterm", ar: "الخداج المتأخر" }
+                ],
+                answer: 1,
+                expEn: "Very preterm birth occurs between 28 and less than 32 weeks.",
+                expAr: "الخداج الشديد (Very preterm) يكون من 28 إلى أقل من 32 أسبوعاً."
+            },
+            {
+                category: "Gestational Age",
+                qEn: "Which gestational age defines an \"Extremely preterm\" infant?",
+                qAr: "أي عمر حمل يحدد الخداج الشديد للغاية؟",
+                options: [
+                    { en: "Less than 28 weeks", ar: "أقل من 28 أسبوعاً" },
+                    { en: "28 to 32 weeks", ar: "28 إلى 32 أسبوعاً" },
+                    { en: "32 to 37 weeks", ar: "32 إلى 37 أسبوعاً" },
+                    { en: "Less than 37 weeks", ar: "أقل من 37 أسبوعاً" }
+                ],
+                answer: 0,
+                expEn: "Extremely preterm is less than 28 weeks of gestation.",
+                expAr: "الخداج الشديد للغاية هو أقل من 28 أسبوعاً."
+            },
+            {
+                category: "Birth Weight",
+                qEn: "According to the birth weight classification, an infant weighing less than 2,500g is classified as:",
+                qAr: "وفقاً لتصنيف وزن الولادة، الرضيع الذي يزن أقل من 2500 غرام يُصنف على أنه:",
+                options: [
+                    { en: "Normal birth weight", ar: "وزن ولادة طبيعي" },
+                    { en: "Low birth weight (LBW) infant", ar: "رضيع منخفض وزن الولادة" },
+                    { en: "Very low birth weight (VLBW) infant", ar: "رضيع منخفض جداً في وزن الولادة" },
+                    { en: "Extremely low birth weight (ELBW) infant", ar: "رضيع منخفض للغاية في وزن الولادة" }
+                ],
+                answer: 1,
+                expEn: "Low birth weight is less than 2,500g; VLBW is <1,500g; ELBW is <1,000g.",
+                expAr: "انخفاض وزن الولادة أقل من 2500 غرام."
+            },
+            {
+                category: "Birth Weight",
+                qEn: "An infant weighing less than 1,500g at birth is classified as:",
+                qAr: "يُصنف الرضيع الذي يزن أقل من 1500 غرام عند الولادة على أنه:",
+                options: [
+                    { en: "Low birth weight infant", ar: "منخفض وزن الولادة" },
+                    { en: "Very low birth weight infant", ar: "منخفض وزن الولادة بشكل شديد (VLBW)" },
+                    { en: "Extremely low birth weight infant", ar: "منخفض للغاية في وزن الولادة" },
+                    { en: "Normal birth weight infant", ar: "طبيعي" }
+                ],
+                answer: 1,
+                expEn: "Very low birth weight (VLBW) is less than 1,500g.",
+                expAr: "انخفاض وزن الولادة الشديد أقل من 1500 غرام."
+            },
+            {
+                category: "Characteristics",
+                qEn: "Which of the following is a physical characteristic of a premature baby?",
+                qAr: "أي مما يلي يُعد من الخصائص الجسدية للطفل الخديج؟",
+                options: [
+                    { en: "Thick, opaque skin", ar: "جلد سميك ومعتم" },
+                    { en: "Body is small and disproportionate to the head", ar: "الجسم صغير وغير متناسب مع حجم الرأس" },
+                    { en: "Absence of fine body hair", ar: "غياب الشعر الناعم عن الجسم" },
+                    { en: "High body temperature after birth", ar: "ارتفاع درجة حرارة الجسم بعد الولادة" }
+                ],
+                answer: 1,
+                expEn: "Premature babies have a small body disproportionate to the head, thin see-through skin, and fine hair covering much of the body.",
+                expAr: "يكون جسم الخديج صغيراً وغير متناسب مع الرأس."
+            },
+            {
+                category: "Characteristics",
+                qEn: "Why do premature babies experience low body temperature, especially immediately after birth?",
+                qAr: "لماذا يعاني الأطفال الخدج من انخفاض درجة حرارة الجسم، خاصة بعد الولادة مباشرة؟",
+                options: [
+                    { en: "High fat supplies in the body", ar: "كثرة مخزون الدهون في الجسم" },
+                    { en: "Low fat supplies in the body", ar: "قلة مخزون الدهون في الجسم" },
+                    { en: "Excessive sweating", ar: "التعرق المفرط" },
+                    { en: "Thick skin layer", ar: "طبقة الجلد السميكة" }
+                ],
+                answer: 1,
+                expEn: "Low body temperature in preterm babies is caused by low fat supplies in the body.",
+                expAr: "يحدث ذلك بسبب قلة مخزون الدهون في الجسم."
+            },
+            {
+                category: "Characteristics",
+                qEn: "Which of the following describes the skin of a premature baby?",
+                qAr: "أي مما يلي يصف جلد الطفل الخديج؟",
+                options: [
+                    { en: "Thick and dry", ar: "سميك وجاف" },
+                    { en: "Thin and see-through", ar: "رقيق وشفاف يمكن رؤية ما تحته" },
+                    { en: "Cracked and peeling", ar: "متشقق ومتقشر" },
+                    { en: "Dark and oily", ar: "داكن ودهني" }
+                ],
+                answer: 1,
+                expEn: "Premature infants have thin, see-through skin and fine hair (lanugo) covering much of the body.",
+                expAr: "جلد الخديج رقيق وشفاف."
+            },
+            {
+                category: "Complications",
+                qEn: "Which of the following is a complication of a premature baby?",
+                qAr: "أي مما يلي يُعد من مضاعفات الطفل الخديج؟",
+                options: [
+                    { en: "Hyperglycaemia", ar: "ارتفاع سكر الدم" },
+                    { en: "Hypoglycaemia", ar: "نقص سكر الدم" },
+                    { en: "Polycythaemia", ar: "زيادة كريات الدم الحمراء" },
+                    { en: "Hypertension", ar: "ارتفاع ضغط الدم" }
+                ],
+                answer: 1,
+                expEn: "Complications include hypoglycaemia, hypothermia, RDS, prolonged jaundice, NEC, intracranial haemorrhage, anaemia, vision/hearing problems, and asthma.",
+                expAr: "نقص سكر الدم من مضاعفات الخديج."
+            },
+            {
+                category: "Complications",
+                qEn: "What does the abbreviation \"RDS\" stand for among premature baby complications?",
+                qAr: "إلى ماذا يرمز الاختصار \"RDS\" ضمن مضاعفات الطفل الخديج؟",
+                options: [
+                    { en: "Renal Disease Syndrome", ar: "متلازمة أمراض الكلى" },
+                    { en: "Respiratory Distress Syndrome", ar: "متلازمة الضائقة التنفسية" },
+                    { en: "Rapid Digestion System", ar: "نظام الهضم السريع" },
+                    { en: "Red Blood Cell Deficiency", ar: "نقص خلايا الدم الحمراء" }
+                ],
+                answer: 1,
+                expEn: "RDS stands for Respiratory Distress Syndrome.",
+                expAr: "RDS تعني متلازمة الضائقة التنفسية."
+            },
+            {
+                category: "Complications",
+                qEn: "Which gastrointestinal complication can occur in premature babies?",
+                qAr: "أي من مضاعفات الجهاز الهضمي التالية قد تحدث لدى الأطفال الخدج؟",
+                options: [
+                    { en: "Appendicitis", ar: "التهاب الزائدة الدودية" },
+                    { en: "Necrotizing enterocolitis (NEC)", ar: "التهاب الأمعاء والقولون الناخر" },
+                    { en: "Peptic ulcer", ar: "القرحة الهضمية" },
+                    { en: "Gallstones", ar: "حصى المرارة" }
+                ],
+                answer: 1,
+                expEn: "Necrotizing enterocolitis (NEC) is a listed complication of prematurity.",
+                expAr: "التهاب الأمعاء والقولون الناخر من مضاعفات الخدج."
+            },
+            {
+                category: "Nursing Care",
+                qEn: "When administering oxygen to a premature baby, the concentration should NOT exceed:",
+                qAr: "عند إعطاء الأكسجين للطفل الخديج، يجب ألا تتجاوز النسبة:",
+                options: [
+                    { en: "20%", ar: "20%" },
+                    { en: "40%", ar: "40%" },
+                    { en: "60%", ar: "60%" },
+                    { en: "80%", ar: "80%" }
+                ],
+                answer: 1,
+                expEn: "Nursing care states oxygen administration should not exceed 40%.",
+                expAr: "إعطاء الأكسجين يجب ألا يتجاوز 40%."
+            },
+            {
+                category: "Nursing Care",
+                qEn: "What type of incubator should a premature baby be placed in?",
+                qAr: "في أي نوع من الحاضنات يجب وضع الطفل الخديج؟",
+                options: [
+                    { en: "Open radiant warmer only", ar: "مدفأة إشعاعية مفتوحة فقط" },
+                    { en: "Closed type incubator", ar: "حاضنة مغلقة النوع" },
+                    { en: "Standard crib", ar: "سرير عادي" },
+                    { en: "Heating pad", ar: "وسادة تدفئة" }
+                ],
+                answer: 1,
+                expEn: "Premature babies are admitted to NICU and placed in a closed type incubator.",
+                expAr: "يُوضع الطفل الخديج في حاضنة مغلقة النوع."
+            },
+            {
+                category: "Nursing Care",
+                qEn: "Which of the following is NOT a listed nursing care measure for a premature baby?",
+                qAr: "أي مما يلي ليس من إجراءات الرعاية التمريضية المذكورة للطفل الخديج؟",
+                options: [
+                    { en: "Prevention of infection", ar: "الوقاية من العدوى" },
+                    { en: "Charting intake and output", ar: "تسجيل السوائل الداخلة والخارجة" },
+                    { en: "Care of the eyes and cord", ar: "العناية بالعينين والحبل السري" },
+                    { en: "Immediate solid food feeding", ar: "التغذية الفورية بالطعام الصلب" }
+                ],
+                answer: 3,
+                expEn: "Solid food feeding is inappropriate for a premature newborn.",
+                expAr: "الطعام الصلب غير مناسب للطفل الخديج."
+            },
+            {
+                category: "Incubator",
+                qEn: "What is a Neonatal Incubator?",
+                qAr: "ما هي حاضنة حديثي الولادة؟",
+                options: [
+                    { en: "A device solely for phototherapy", ar: "جهاز للعلاج الضوئي فقط" },
+                    { en: "A rigid box-like enclosure providing a controlled environment for observation and care", ar: "حاوية صلبة تشبه الصندوق توفر بيئة مضبوطة للمراقبة والرعاية" },
+                    { en: "A mechanical ventilator machine", ar: "جهاز تهوية ميكانيكية" },
+                    { en: "A portable feeding pump", ar: "مضخة تغذية محمولة" }
+                ],
+                answer: 1,
+                expEn: "It is a rigid box-like enclosure in which an infant can be kept in a controlled environment for observation and care.",
+                expAr: "هي حاوية صلبة تشبه الصندوق توفر بيئة مضبوطة للرضيع."
+            },
+            {
+                category: "Incubator",
+                qEn: "Which of the following is a benefit of a neonatal incubator?",
+                qAr: "أي مما يلي يُعد من فوائد حاضنة حديثي الولادة؟",
+                options: [
+                    { en: "Increases noise exposure", ar: "زيادة التعرض للضوضاء" },
+                    { en: "Controls temperature and humidity", ar: "التحكم بدرجة الحرارة والرطوبة" },
+                    { en: "Replaces the need for feeding", ar: "تلغي الحاجة للتغذية" },
+                    { en: "Prevents the need for monitoring", ar: "تلغي الحاجة للمراقبة" }
+                ],
+                answer: 1,
+                expEn: "Benefits include controlling temperature, humidity, delivering extra oxygen, and protecting against infections and noise.",
+                expAr: "الحاضنة تتحكم بالحرارة والرطوبة وتحمي من العدوى والضوضاء."
+            },
+            {
+                category: "Incubator Layout",
+                qEn: "In the basic incubator layout, what filters the fresh air entering the incubator?",
+                qAr: "في المخطط الأساسي للحاضنة، ما الذي ينقي الهواء النقي الداخل إلى الحاضنة؟",
+                options: [
+                    { en: "Exhaust vent", ar: "فتحات خروج الهواء" },
+                    { en: "Bacterial filter", ar: "فلتر بكتيري" },
+                    { en: "Perspex canopy", ar: "الغطاء الشفاف" },
+                    { en: "Thermostat sensor", ar: "حساس منظم الحرارة" }
+                ],
+                answer: 1,
+                expEn: "Fresh air passes through a bacterial filter before being moved by the fan.",
+                expAr: "يمر الهواء النقي عبر فلتر بكتيري."
+            },
+            {
+                category: "Incubator Indications",
+                qEn: "Which temperature threshold is an indication for placing a hypothermic child in a neonatal incubator?",
+                qAr: "ما هي درجة الحرارة التي تُعد داعياً لوضع الطفل المصاب بانخفاض الحرارة في الحاضنة؟",
+                options: [
+                    { en: "Less than 36°C", ar: "أقل من 36 درجة مئوية" },
+                    { en: "Less than 35°C", ar: "أقل من 35 درجة مئوية" },
+                    { en: "Less than 32°C", ar: "أقل من 32 درجة مئوية" },
+                    { en: "Less than 37.5°C", ar: "أقل من 37.5 درجة مئوية" }
+                ],
+                answer: 2,
+                expEn: "Indications include hypothermic child (<32°C).",
+                expAr: "من دواعي الاستخدام الطفل المصاب بانخفاض حرارة أقل من 32°C."
+            },
+            {
+                category: "Incubator Indications",
+                qEn: "For which of the following is a neonatal incubator also used within the hospital?",
+                qAr: "لأي غرض آخر تُستخدم حاضنة حديثي الولادة داخل المستشفى؟",
+                options: [
+                    { en: "Only for bathing", ar: "للاستحمام فقط" },
+                    { en: "Shifting babies for investigations like CT scan and MRI", ar: "نقل الأطفال لإجراء فحوصات مثل المفراس والرنين" },
+                    { en: "Storing medications", ar: "تخزين الأدوية" },
+                    { en: "Performing major surgeries", ar: "إجراء العمليات الجراحية الكبرى" }
+                ],
+                answer: 1,
+                expEn: "Incubators are used for inter-hospital transport and shifting babies inside the hospital for CT/MRI.",
+                expAr: "تُستخدم لنقل الأطفال لإجراء فحوصات مثل CT و MRI."
+            },
+            {
+                category: "Incubator Care",
+                qEn: "How often should the incubator temperature be checked and recorded?",
+                qAr: "كم مرة يجب فحص درجة حرارة الحاضنة وتسجيلها؟",
+                options: [
+                    { en: "Once a day", ar: "مرة يومياً" },
+                    { en: "Hourly", ar: "كل ساعة" },
+                    { en: "Every 6 hours", ar: "كل 6 ساعات" },
+                    { en: "Every 12 hours", ar: "كل 12 ساعة" }
+                ],
+                answer: 1,
+                expEn: "When preparing the incubator, check and record its temperature hourly.",
+                expAr: "يجب فحص درجة حرارة الحاضنة وتسجيلها كل ساعة."
+            },
+            {
+                category: "Incubator Care",
+                qEn: "What is the target axillary temperature range for a baby inside an incubator?",
+                qAr: "ما هو النطاق المستهدف لدرجة حرارة الإبط للطفل داخل الحاضنة؟",
+                options: [
+                    { en: "35.0°C – 36.0°C", ar: "35.0 - 36.0 درجة مئوية" },
+                    { en: "36.5°C – 37.2°C", ar: "36.5 - 37.2 درجة مئوية" },
+                    { en: "37.5°C – 38.5°C", ar: "37.5 - 38.5 درجة مئوية" },
+                    { en: "34.0°C – 35.5°C", ar: "34.0 - 35.5 درجة مئوية" }
+                ],
+                answer: 1,
+                expEn: "Maintain the baby's axilla temperature between 36.5°C and 37.2°C.",
+                expAr: "يجب الحفاظ على حرارة الإبط بين 36.5 و 37.2 درجة مئوية."
+            },
+            {
+                category: "Incubator Care",
+                qEn: "What is the default incubator temperature in the NICU?",
+                qAr: "ما هي درجة الحرارة الافتراضية للحاضنة في وحدة العناية المركزة لحديثي الولادة (NICU)؟",
+                options: [
+                    { en: "32°C", ar: "32 درجة مئوية" },
+                    { en: "35°C", ar: "35 درجة مئوية" },
+                    { en: "37°C", ar: "37 درجة مئوية" },
+                    { en: "38°C", ar: "38 درجة مئوية" }
+                ],
+                answer: 1,
+                expEn: "The default temperature in the NICU is 35°C.",
+                expAr: "درجة الحرارة الافتراضية هي 35 درجة مئوية."
+            },
+            {
+                category: "Incubator Care",
+                qEn: "When adjusting the incubator temperature, how much should it be changed at a time?",
+                qAr: "عند تعديل درجة حرارة الحاضنة، ما مقدار التغيير المسموح به في كل مرة؟",
+                options: [
+                    { en: "No more or less than 0.5°C at a time", ar: "لا يزيد أو ينقص عن 0.5 درجة في كل مرة" },
+                    { en: "1.0°C at a time", ar: "درجة واحدة في كل مرة" },
+                    { en: "2.0°C at a time", ar: "درجتان في كل مرة" },
+                    { en: "3.0°C at a time", ar: "ثلاث درجات في كل مرة" }
+                ],
+                answer: 0,
+                expEn: "Adjust by no more or less than 0.5°C at a time, and re-check within half an hour.",
+                expAr: "لا يزيد أو ينقص عن نصف درجة (0.5) في كل مرة."
+            },
+            {
+                category: "Incubator Care",
+                qEn: "How often should the baby's temperature be documented as condition dictates after the initial hour?",
+                qAr: "كل كم ساعة تُسجل درجة حرارة الطفل حسب حالته بعد الساعة الأولى؟",
+                options: [
+                    { en: "Every 1 hour", ar: "كل ساعة" },
+                    { en: "Every 4–6 hours", ar: "كل 4 إلى 6 ساعات" },
+                    { en: "Every 12 hours", ar: "كل 12 ساعة" },
+                    { en: "Once every 24 hours", ar: "مرة كل 24 ساعة" }
+                ],
+                answer: 1,
+                expEn: "Temperature is documented 4–6 hourly as the condition dictates.",
+                expAr: "تُسجل درجة الحرارة كل 4 إلى 6 ساعات."
+            },
+            {
+                category: "Humidification",
+                qEn: "Humidification in incubator care is NOT required for babies older than:",
+                qAr: "لا يكون الترطيب داخل الحاضنة مطلوباً للأطفال الذين يزيد عمر حملهم على:",
+                options: [
+                    { en: "28 weeks", ar: "28 أسبوعاً" },
+                    { en: "32 weeks", ar: "32 أسبوعاً" },
+                    { en: "35 weeks", ar: "35 أسبوعاً" },
+                    { en: "37 weeks", ar: "37 أسبوعاً" }
+                ],
+                answer: 1,
+                expEn: "Humidification is utilized for preterm babies only and is NOT required for babies >32 weeks.",
+                expAr: "الترطيب غير مطلوب للأطفال أكبر من 32 أسبوعاً."
+            },
+            {
+                category: "Oxygen Delivery",
+                qEn: "Which of the following is classified as a HIGH-flow oxygen delivery system?",
+                qAr: "أي مما يلي يُصنف كنظام تدفق مرتفع لإعطاء الأكسجين؟",
+                options: [
+                    { en: "Nasal tube", ar: "الأنبوب الأنفي" },
+                    { en: "Face mask", ar: "قناع الوجه" },
+                    { en: "CPAP", ar: "ضغط مجرى الهواء الإيجابي المستمر (CPAP)" },
+                    { en: "Head box", ar: "صندوق الرأس" }
+                ],
+                answer: 2,
+                expEn: "High-flow systems (meeting full ventilatory demand) include CPAP and Ventilators.",
+                expAr: "أنظمة التدفق المرتفع تشمل CPAP وأجهزة التهوية الميكانيكية."
+            },
+            {
+                category: "Nasal Prongs",
+                qEn: "How far do nasal prongs (cannula) protrude into the infant's nares?",
+                qAr: "ما المسافة التي تمتد بها الشعب الأنفية (القنية الأنفية) داخل فتحتي أنف الطفل؟",
+                options: [
+                    { en: "0.5 cm", ar: "0.5 سم" },
+                    { en: "1 cm", ar: "1 سم" },
+                    { en: "3 cm", ar: "3 سم" },
+                    { en: "5 cm", ar: "5 سم" }
+                ],
+                answer: 1,
+                expEn: "Nasal prongs are a low-flow system and protrude 1 cm into the nares.",
+                expAr: "تمتد الشعب الأنفية مسافة 1 سم داخل فتحتي الأنف."
+            },
+            {
+                category: "Nasal Prongs",
+                qEn: "Which of the following is a contraindication for using Nasal Prongs (Nasal Cannula)?",
+                qAr: "أي مما يلي يُعد من موانع استخدام القنية الأنفية؟",
+                options: [
+                    { en: "Low to moderate oxygen requirement", ar: "الحاجة لكمية منخفضة إلى متوسطة من الأكسجين" },
+                    { en: "Mild respiratory distress", ar: "ضائقة تنفسية خفيفة" },
+                    { en: "Long term oxygen therapy", ar: "العلاج بالأكسجين طويل الأمد" },
+                    { en: "Apnea and mouth breathing", ar: "انقطاع النفس والتنفس عن طريق الفم" }
+                ],
+                answer: 3,
+                expEn: "Contraindications for nasal cannula include poor efforts, apnea, severe hypoxia, and mouth breathing.",
+                expAr: "انقطاع النفس والتنفس من الفم من موانع الاستخدام."
+            },
+            {
+                category: "Face Mask",
+                qEn: "What is the FiO2 range delivered by a simple Face Mask?",
+                qAr: "ما هو نطاق تركيز الأكسجين المستنشق (FiO2) الذي يوفره قناع الوجه؟",
+                options: [
+                    { en: "0.1–0.2", ar: "0.1 إلى 0.2" },
+                    { en: "0.2–0.3", ar: "0.2 إلى 0.3" },
+                    { en: "0.4–0.6", ar: "0.4 إلى 0.6" },
+                    { en: "0.8–1.0", ar: "0.8 إلى 1.0" }
+                ],
+                answer: 2,
+                expEn: "A face mask is a low-flow system covering the nose and mouth that delivers 0.4–0.6 FiO2 (indicated for high O2 requirement >40%).",
+                expAr: "يوفر قناع الوجه تركيز أكسجين بين 0.4 و 0.6."
+            }
+        ];
+
+        let questions = [];
+        let userAnswers = [];
+        let currentIndex = 0;
+
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+
+        function toggleTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            localStorage.theme = isDark ? 'dark' : 'light';
+        }
+
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        function startQuiz(shouldShuffle) {
+            questions = shouldShuffle ? shuffleArray(ORIGINAL_QUESTIONS) : [...ORIGINAL_QUESTIONS];
+            userAnswers = new Array(questions.length).fill(null);
+            currentIndex = 0;
+
+            document.getElementById('welcomeScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.add('hidden');
+            document.getElementById('quizScreen').classList.remove('hidden');
+
+            renderNavigator();
+            renderQuestion();
+            updateLiveStats();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderQuestion() {
+            const q = questions[currentIndex];
+            const selected = userAnswers[currentIndex];
+            const isAnswered = selected !== null;
+
+            document.getElementById('questionCounter').textContent = `Question ${currentIndex + 1} / ${questions.length}`;
+            document.getElementById('categoryBadge').textContent = q.category;
+            document.getElementById('progressBar').style.width = `${((currentIndex + 1) / questions.length) * 100}%`;
+
+            const card = document.getElementById('questionCard');
+            card.classList.remove('animate-fade-in');
+            void card.offsetWidth;
+            card.classList.add('animate-fade-in');
+
+            document.getElementById('qTextEn').textContent = `${currentIndex + 1}. ${q.qEn}`;
+            document.getElementById('qTextAr').textContent = q.qAr;
+
+            const letters = ['A', 'B', 'C', 'D'];
+            const container = document.getElementById('optionsContainer');
+            container.innerHTML = '';
+
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.disabled = isAnswered;
+
+                let stateClasses = 'bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700 hover:border-teal-400 dark:hover:border-teal-500 hover:bg-teal-50/50 dark:hover:bg-teal-950/30 text-slate-800 dark:text-slate-100';
+                let badgeClasses = 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-300 dark:border-slate-600';
+
+                if (isAnswered) {
+                    if (idx === q.answer) {
+                        stateClasses = 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-500 text-emerald-900 dark:text-emerald-200 ring-1 ring-emerald-500';
+                        badgeClasses = 'bg-emerald-500 text-white border-emerald-500';
+                    } else if (idx === selected && idx !== q.answer) {
+                        stateClasses = 'bg-rose-50 dark:bg-rose-950/50 border-rose-500 text-rose-900 dark:text-rose-200 ring-1 ring-rose-500';
+                        badgeClasses = 'bg-rose-500 text-white border-rose-500';
+                    } else {
+                        stateClasses = 'bg-slate-50/60 dark:bg-slate-800/30 border-slate-200 dark:border-slate-800 opacity-60 text-slate-500 dark:text-slate-400';
+                    }
+                }
+
+                btn.className = `w-full text-left p-3.5 sm:p-4 rounded-2xl border-2 transition-all flex items-start gap-3 ${stateClasses} ${isAnswered ? 'cursor-default' : 'cursor-pointer active:scale-[0.99]'}`;
+                btn.onclick = () => selectAnswer(idx);
+
+                btn.innerHTML = `
+                    <span class="w-8 h-8 rounded-xl border font-bold text-sm flex items-center justify-center shrink-0 mt-0.5 transition-colors ${badgeClasses}">
+                        ${letters[idx]}
+                    </span>
+                    <div class="flex-1 min-w-0 space-y-1">
+                        <div class="text-sm sm:text-base font-semibold leading-snug" dir="ltr">${opt.en}</div>
+                        <div class="text-sm sm:text-base font-ar font-semibold opacity-90 text-right leading-snug" dir="rtl">${opt.ar}</div>
+                    </div>
+                `;
+                container.appendChild(btn);
+            });
+
+            const expBox = document.getElementById('explanationBox');
+            if (isAnswered) {
+                const isCorrect = selected === q.answer;
+                expBox.classList.remove('hidden');
+                expBox.className = `mt-6 p-4 rounded-2xl border ${
+                    isCorrect
+                        ? 'bg-emerald-50/80 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800'
+                        : 'bg-rose-50/80 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800'
+                }`;
+                document.getElementById('explanationHeader').innerHTML = isCorrect
+                    ? `<span class="text-emerald-700 dark:text-emerald-300">✓ Correct Answer! / إجابة صحيحة</span>`
+                    : `<span class="text-rose-700 dark:text-rose-300">✗ Incorrect — Correct option is (${letters[q.answer]}) / إجابة خاطئة</span>`;
+                document.getElementById('expTextEn').textContent = q.expEn;
+                document.getElementById('expTextAr').textContent = q.expAr;
+            } else {
+                expBox.classList.add('hidden');
+            }
+
+            document.getElementById('prevBtn').disabled = currentIndex === 0;
+            document.getElementById('nextBtnLabel').textContent = currentIndex === questions.length - 1 ? 'Finish Quiz' : 'Next';
+            renderNavigator();
+        }
+
+        function selectAnswer(optionIdx) {
+            if (userAnswers[currentIndex] !== null) return;
+            userAnswers[currentIndex] = optionIdx;
+            updateLiveStats();
+            renderQuestion();
+        }
+
+        function updateLiveStats() {
+            let correct = 0, wrong = 0;
+            userAnswers.forEach((ans, idx) => {
+                if (ans === null) return;
+                if (ans === questions[idx].answer) correct++;
+                else wrong++;
+            });
+            document.getElementById('liveCorrect').textContent = correct;
+            document.getElementById('liveWrong').textContent = wrong;
+        }
+
+        function renderNavigator() {
+            const grid = document.getElementById('navigatorGrid');
+            grid.innerHTML = '';
+            questions.forEach((q, idx) => {
+                const ans = userAnswers[idx];
+                let classes = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700';
+
+                if (ans !== null) {
+                    classes = ans === q.answer
+                        ? 'bg-emerald-500 text-white border-emerald-600'
+                        : 'bg-rose-500 text-white border-rose-600';
+                }
+                if (idx === currentIndex) {
+                    classes += ' ring-2 ring-offset-2 ring-teal-500 dark:ring-offset-slate-900 font-extrabold';
+                }
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = idx + 1;
+                btn.className = `h-9 rounded-xl border text-xs font-bold transition-all hover:scale-105 ${classes}`;
+                btn.onclick = () => {
+                    currentIndex = idx;
+                    renderQuestion();
+                };
+                grid.appendChild(btn);
+            });
+        }
+
+        function prevQuestion() {
+            if (currentIndex > 0) {
+                currentIndex--;
+                renderQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentIndex < questions.length - 1) {
+                currentIndex++;
+                renderQuestion();
+            } else {
+                finishQuiz();
+            }
+        }
+
+        function finishQuiz() {
+            let correct = 0, wrong = 0, unanswered = 0;
+            questions.forEach((q, idx) => {
+                const ans = userAnswers[idx];
+                if (ans === null) unanswered++;
+                else if (ans === q.answer) correct++;
+                else wrong++;
+            });
+
+            const pct = Math.round((correct / questions.length) * 100);
+            document.getElementById('scorePercent').textContent = `${pct}%`;
+            document.getElementById('scoreFraction').textContent = `${correct} / ${questions.length}`;
+            document.getElementById('resCorrect').textContent = correct;
+            document.getElementById('resWrong').textContent = wrong;
+            document.getElementById('resUnanswered').textContent = unanswered;
+
+            const badge = document.getElementById('gradeBadge');
+            if (pct >= 90) {
+                badge.textContent = '★ Excellent / امتياز';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300';
+            } else if (pct >= 80) {
+                badge.textContent = '✓ Very Good / جيد جداً';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-teal-100 text-teal-800 dark:bg-teal-900/50 dark:text-teal-300';
+            } else if (pct >= 60) {
+                badge.textContent = 'Good / جيد';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-300';
+            } else {
+                badge.textContent = 'Keep Reviewing / حاول مجدداً للمراجعة';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300';
+            }
+
+            document.getElementById('quizScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.remove('hidden');
+            filterReview('all');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function filterReview(type) {
+            ['all', 'correct', 'incorrect'].forEach(t => {
+                const el = document.getElementById(`filter-${t}`);
+                el.className = t === type
+                    ? 'px-3 py-1.5 rounded-lg bg-teal-600 text-white transition-colors'
+                    : 'px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
+            });
+
+            const list = document.getElementById('reviewList');
+            list.innerHTML = '';
+            const letters = ['A', 'B', 'C', 'D'];
+            let count = 0;
+
+            questions.forEach((q, idx) => {
+                const ans = userAnswers[idx];
+                const isCorrect = ans === q.answer;
+                if (type === 'correct' && !isCorrect) return;
+                if (type === 'incorrect' && isCorrect) return;
+                count++;
+
+                const card = document.createElement('div');
+                card.className = `bg-white dark:bg-slate-900 rounded-2xl p-5 border shadow-sm ${
+                    isCorrect ? 'border-emerald-200 dark:border-emerald-900/60' : 'border-rose-200 dark:border-rose-900/60'
+                }`;
+
+                const userText = ans !== null
+                    ? `<span class="font-bold">(${letters[ans]})</span> ${q.options[ans].en} — <span class="font-ar">${q.options[ans].ar}</span>`
+                    : `<span class="italic opacity-75">Not answered / لم يُجب</span>`;
+
+                card.innerHTML = `
+                    <div class="flex items-start justify-between gap-3 mb-3">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${
+                            isCorrect
+                                ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300'
+                                : 'bg-rose-100 text-rose-800 dark:bg-rose-900/50 dark:text-rose-300'
+                        }">
+                            Q${idx + 1} • ${isCorrect ? 'Correct' : (ans === null ? 'Skipped' : 'Wrong')}
+                        </span>
+                        <span class="text-xs font-semibold text-slate-400">${q.category}</span>
+                    </div>
+
+                    <p class="font-bold text-slate-900 dark:text-white mb-1">${q.qEn}</p>
+                    <p class="font-ar font-bold text-teal-700 dark:text-teal-300 text-right mb-4" dir="rtl">${q.qAr}</p>
+
+                    <div class="space-y-2 text-sm">
+                        <div class="p-3 rounded-xl ${isCorrect ? 'bg-emerald-50 dark:bg-emerald-950/30 text-emerald-900 dark:text-emerald-200' : 'bg-rose-50 dark:bg-rose-950/30 text-rose-900 dark:text-rose-200'}">
+                            <div class="text-xs font-bold opacity-75 mb-0.5">Your Answer / إجابتك:</div>
+                            <div>${userText}</div>
+                        </div>
+
+                        ${!isCorrect ? `
+                        <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 text-emerald-900 dark:text-emerald-200">
+                            <div class="text-xs font-bold opacity-75 mb-0.5">Correct Answer / الإجابة الصحيحة:</div>
+                            <div><span class="font-bold">(${letters[q.answer]})</span> ${q.options[q.answer].en} — <span class="font-ar">${q.options[q.answer].ar}</span></div>
+                        </div>` : ''}
+
+                        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700/70">
+                            <div class="text-xs font-bold text-slate-500 dark:text-slate-400 mb-1">Explanation / الشرح:</div>
+                            <p class="mb-1">${q.expEn}</p>
+                            <p class="font-ar text-right" dir="rtl">${q.expAr}</p>
+                        </div>
+                    </div>
+                `;
+                list.appendChild(card);
+            });
+
+            if (count === 0) {
+                list.innerHTML = `<div class="text-center py-8 text-slate-500 dark:text-slate-400 font-semibold">No questions match this filter. / لا توجد أسئلة مطابقة لهذا الفلتر.</div>`;
+            }
+        }
+    </script>
+</body>
+</html>

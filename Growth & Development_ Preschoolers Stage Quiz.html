@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growth &amp; Development: Preschoolers Stage | نمو الإنسان وتطوره: مرحلة ما قبل المدرسة</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        en: ['Inter', 'sans-serif'],
+                        ar: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', 'Cairo', sans-serif;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .font-ar { font-family: 'Cairo', sans-serif; }
+        .font-en { font-family: 'Inter', sans-serif; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.3s ease-out forwards;
+        }
+
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        .dark ::-webkit-scrollbar-thumb { background: #475569; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-white/85 dark:bg-slate-900/85 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-500 to-cyan-600 flex items-center justify-center text-white shadow-md shrink-0">
+                    <!-- Medical Heart/Pulse Icon -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                    </svg>
+                </div>
+                <div class="leading-tight">
+                    <h1 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Growth &amp; Development: Preschoolers Stage</h1>
+                    <p class="text-xs font-ar text-teal-600 dark:text-teal-400 font-semibold" dir="rtl">نمو الإنسان وتطوره: مرحلة ما قبل المدرسة (3–6 سنوات)</p>
+                </div>
+            </div>
+
+            <!-- Dark / Light Mode Toggle -->
+            <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle Dark Mode"
+                class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+                <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                </svg>
+                <svg class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6 sm:py-8">
+
+        <!-- 1. WELCOME SCREEN -->
+        <section id="welcomeScreen" class="animate-fade-in max-w-2xl mx-auto">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl shadow-xl shadow-slate-200/60 dark:shadow-none border border-slate-200 dark:border-slate-800 overflow-hidden">
+                <div class="bg-gradient-to-br from-teal-600 via-teal-700 to-cyan-700 p-6 sm:p-8 text-white text-center">
+                    <span class="inline-block px-3 py-1 rounded-full bg-white/20 backdrop-blur-sm text-xs font-semibold tracking-wide mb-3">
+                        Pediatric Nursing • Bilingual Quiz Portal
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">Preschoolers Stage (3–6 Years)</h2>
+                    <h3 class="text-xl sm:text-2xl font-ar font-bold text-teal-100" dir="rtl">اختبار مرحلة ما قبل المدرسة (3–6 سنوات)</h3>
+                </div>
+
+                <div class="p-6 sm:p-8 space-y-6">
+                    <div class="grid grid-cols-3 gap-3 text-center">
+                        <div class="p-3 sm:p-4 rounded-2xl bg-teal-50 dark:bg-teal-950/40 border border-teal-100 dark:border-teal-900/50">
+                            <div class="text-2xl font-extrabold text-teal-600 dark:text-teal-400">30</div>
+                            <div class="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Questions</div>
+                            <div class="text-xs font-ar text-slate-500 dark:text-slate-400">سؤال</div>
+                        </div>
+                        <div class="p-3 sm:p-4 rounded-2xl bg-cyan-50 dark:bg-cyan-950/40 border border-cyan-100 dark:border-cyan-900/50">
+                            <div class="text-2xl font-extrabold text-cyan-600 dark:text-cyan-400">4</div>
+                            <div class="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Options / Q</div>
+                            <div class="text-xs font-ar text-slate-500 dark:text-slate-400">اختيارات</div>
+                        </div>
+                        <div class="p-3 sm:p-4 rounded-2xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                            <div class="text-2xl font-extrabold text-slate-700 dark:text-slate-200">EN/AR</div>
+                            <div class="text-xs font-semibold text-slate-600 dark:text-slate-400 mt-0.5">Bilingual</div>
+                            <div class="text-xs font-ar text-slate-500 dark:text-slate-400">ثنائي اللغة</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 dark:bg-slate-800/60 rounded-2xl p-4 space-y-2 text-sm border border-slate-200/70 dark:border-slate-700/70">
+                        <p class="font-semibold text-slate-800 dark:text-slate-200 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+                            Strictly excludes sections marked "محذوف" (physiological vitals, Tables 7.1 &amp; 7.2, accidents/poor children blocks, and last line).
+                        </p>
+                        <p class="font-ar text-slate-600 dark:text-slate-300 text-right" dir="rtl">
+                            • يستثني جميع المواضيع الموسومة بـ «محذوف» أو المؤطرة بالأحمر (العلامات الحيوية، الجداول 7.1 و7.2، الحوادث، والسطر الأخير).
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                        <button onclick="startQuiz(false)"
+                            class="flex-1 py-3.5 px-6 rounded-2xl bg-teal-600 hover:bg-teal-700 active:scale-[0.98] text-white font-bold shadow-lg shadow-teal-600/25 transition-all flex items-center justify-center gap-2">
+                            <span>Start Quiz</span>
+                            <span class="font-ar font-semibold">/ ابدأ الاختبار</span>
+                        </button>
+                        <button onclick="startQuiz(true)"
+                            class="py-3.5 px-5 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-semibold transition-all flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                            </svg>
+                            <span>Shuffle &amp; Start</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. INTERACTIVE QUIZ SCREEN -->
+        <section id="quizScreen" class="hidden space-y-5">
+            <!-- Top Progress Bar -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-sm">
+                    <div class="flex items-center gap-2">
+                        <span id="questionCounter" class="px-3 py-1 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-300 font-bold">
+                            Question 1 / 30
+                        </span>
+                        <span id="categoryBadge" class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold">
+                            Category
+                        </span>
+                    </div>
+                    <div class="flex items-center gap-3 text-xs font-bold">
+                        <span class="text-emerald-600 dark:text-emerald-400">✓ <span id="liveCorrect">0</span></span>
+                        <span class="text-rose-600 dark:text-rose-400">✗ <span id="liveWrong">0</span></span>
+                        <button onclick="finishQuiz()" class="px-3 py-1.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white transition-colors">
+                            Finish / إنهاء
+                        </button>
+                    </div>
+                </div>
+                <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                    <div id="progressBar" class="h-full bg-gradient-to-r from-teal-500 to-cyan-600 rounded-full transition-all duration-300" style="width: 3.33%"></div>
+                </div>
+            </div>
+
+            <!-- Question Card -->
+            <div id="questionCard" class="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-md animate-fade-in">
+                <div class="space-y-3 mb-6">
+                    <p id="qTextEn" class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-snug" dir="ltr"></p>
+                    <p id="qTextAr" class="text-lg sm:text-xl font-ar font-bold text-teal-700 dark:text-teal-300 leading-relaxed text-right border-r-4 border-teal-500 pr-3" dir="rtl"></p>
+                </div>
+
+                <div id="optionsContainer" class="space-y-3"></div>
+
+                <!-- Instant Explanation Box -->
+                <div id="explanationBox" class="hidden mt-6 p-4 rounded-2xl border transition-all">
+                    <div id="explanationHeader" class="font-bold text-sm mb-2 flex items-center gap-2"></div>
+                    <p id="expTextEn" class="text-sm text-slate-700 dark:text-slate-200 mb-1.5" dir="ltr"></p>
+                    <p id="expTextAr" class="text-sm font-ar text-slate-700 dark:text-slate-200 text-right" dir="rtl"></p>
+                </div>
+
+                <!-- Nav Buttons -->
+                <div class="flex items-center justify-between gap-3 mt-7 pt-5 border-t border-slate-100 dark:border-slate-800">
+                    <button id="prevBtn" onclick="prevQuestion()"
+                        class="px-4 sm:px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-sm transition-colors disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1.5">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
+                        <span>Previous</span>
+                    </button>
+
+                    <button id="nextBtn" onclick="nextQuestion()"
+                        class="px-5 sm:px-6 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm shadow-md shadow-teal-600/20 transition-colors flex items-center gap-1.5">
+                        <span id="nextBtnLabel">Next</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 30-Question Navigator Grid -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <h3 class="text-sm font-bold text-slate-700 dark:text-slate-300">
+                        Question Navigator <span class="font-ar text-slate-500 dark:text-slate-400">/ خريطة الأسئلة (30)</span>
+                    </h3>
+                    <div class="flex items-center gap-3 text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Correct</span>
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> Wrong</span>
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 dark:bg-slate-700"></span> Unanswered</span>
+                    </div>
+                </div>
+                <div id="navigatorGrid" class="grid grid-cols-6 sm:grid-cols-10 gap-2"></div>
+            </div>
+        </section>
+
+        <!-- 3. RESULTS & REVIEW SCREEN -->
+        <section id="resultsScreen" class="hidden space-y-6 animate-fade-in">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-lg text-center">
+                <div id="gradeBadge" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4"></div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-1">Quiz Completed!</h2>
+                <p class="text-lg font-ar font-bold text-teal-600 dark:text-teal-400 mb-6" dir="rtl">اكتمل الاختبار — ملخص النتيجة</p>
+
+                <div class="flex flex-wrap justify-center items-center gap-6 sm:gap-10 mb-7">
+                    <div class="w-28 h-28 rounded-full border-8 border-teal-500 flex flex-col items-center justify-center bg-teal-50 dark:bg-teal-950/40">
+                        <span id="scorePercent" class="text-3xl font-extrabold text-teal-700 dark:text-teal-300">0%</span>
+                        <span id="scoreFraction" class="text-xs font-bold text-slate-500 dark:text-slate-400">0 / 30</span>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div class="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-900/50 min-w-[78px]">
+                            <div id="resCorrect" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">0</div>
+                            <div class="text-xs font-semibold text-emerald-700 dark:text-emerald-300">Correct</div>
+                        </div>
+                        <div class="p-3 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900/50 min-w-[78px]">
+                            <div id="resWrong" class="text-2xl font-extrabold text-rose-600 dark:text-rose-400">0</div>
+                            <div class="text-xs font-semibold text-rose-700 dark:text-rose-300">Wrong</div>
+                        </div>
+                        <div class="p-3 rounded-2xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 min-w-[78px]">
+                            <div id="resUnanswered" class="text-2xl font-extrabold text-slate-600 dark:text-slate-300">0</div>
+                            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">Skipped</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-3">
+                    <button onclick="startQuiz(false)"
+                        class="px-6 py-3 rounded-2xl bg-teal-600 hover:bg-teal-700 text-white font-bold shadow-md shadow-teal-600/20 transition-all">
+                        Retake Quiz / إعادة الاختبار
+                    </button>
+                    <button onclick="startQuiz(true)"
+                        class="px-6 py-3 rounded-2xl bg-cyan-700 hover:bg-cyan-800 text-white font-bold shadow-md shadow-cyan-700/20 transition-all">
+                        Shuffle Questions / خلط الأسئلة
+                    </button>
+                </div>
+            </div>
+
+            <!-- Answer Review -->
+            <div class="space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">
+                        Answer Review <span class="font-ar text-teal-600 dark:text-teal-400">/ مراجعة الأجوبة</span>
+                    </h3>
+                    <div class="flex bg-white dark:bg-slate-900 p-1 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm text-xs font-bold">
+                        <button onclick="filterReview('all')" id="filter-all" class="px-3 py-1.5 rounded-lg bg-teal-600 text-white transition-colors">All / الكل</button>
+                        <button onclick="filterReview('correct')" id="filter-correct" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Correct</button>
+                        <button onclick="filterReview('incorrect')" id="filter-incorrect" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Incorrect</button>
+                    </div>
+                </div>
+                <div id="reviewList" class="space-y-4"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-auto py-5 text-center text-xs text-slate-500 dark:text-slate-400 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+        <p class="font-semibold">Growth &amp; Development: Preschoolers Stage • Lecture 5 (م5 نمو مؤشرة)</p>
+        <p class="font-ar mt-0.5" dir="rtl">اختبار تفاعلي شامل (30 سؤال) — مرحلة ما قبل المدرسة (باستثناء جميع المواضيع المحذوفة)</p>
+    </footer>
+
+    <script>
+        // 30 Multiple-Choice Questions strictly derived from included sections of م5 نمو مؤشرة.pdf
+        // Excludes: Physiological vitals (محذوف), Tables 7.1 & 7.2 (محذوف), Common accidents/poor children blocks (محذوف), last line (محذوف)
+        const ORIGINAL_QUESTIONS = [
+            {
+                category: "Age & Growth Pace",
+                qEn: "What is the age range of the preschoolers stage, and how is physical growth characterized during this period?",
+                qAr: "ما هو العمر الزمني لمرحلة ما قبل المدرسة، وكيف يُوصف النمو الجسدي خلالها؟",
+                options: [
+                    { en: "3 to 6 years; relatively slow and gradual growth", ar: "من 3 إلى 6 سنوات؛ نمو بطيء وتدريجي نسبياً" },
+                    { en: "1 to 3 years; fastest growth of the lifespan", ar: "من 1 إلى 3 سنوات؛ أسرع نمو في العمر" },
+                    { en: "6 to 12 years; sudden adolescent growth spurt", ar: "من 6 إلى 12 سنة؛ طفرة نمو المراهقة" },
+                    { en: "Birth to 1 year; cessation of limb growth", ar: "من الولادة إلى سنة؛ توقف نمو الأطراف" }
+                ],
+                answer: 0,
+                expEn: "Preschoolers are 3–6 years old, and growth during this period is slow and gradual.",
+                expAr: "مرحلة ما قبل المدرسة من 3 إلى 6 سنوات، ويكون النمو خلالها بطيئاً وتدريجياً."
+            },
+            {
+                category: "Physical Growth",
+                qEn: "Approximately how much weight does a preschooler gain per year?",
+                qAr: "كم يزداد وزن طفل ما قبل المدرسة تقريباً في السنة؟",
+                options: [
+                    { en: "About 1.8 kg/year", ar: "نحو 1.8 كغم / سنة" },
+                    { en: "About 5.0 kg/year", ar: "نحو 5.0 كغم / سنة" },
+                    { en: "About 0.5 kg/year", ar: "نحو 0.5 كغم / سنة" },
+                    { en: "About 8.5 kg/year", ar: "نحو 8.5 كغم / سنة" }
+                ],
+                answer: 0,
+                expEn: "The lecture specifies that the preschooler gains approximately 1.8 kg/year.",
+                expAr: "تذكر المحاضرة أن وزن طفل ما قبل المدرسة يزداد بنحو 1.8 كغم في السنة."
+            },
+            {
+                category: "Physical Growth",
+                qEn: "By what age does a preschooler double their birth length?",
+                qAr: "بحلول أي عمر يتضاعف طول طفل ما قبل المدرسة مقارنة بطوله عند الولادة؟",
+                options: [
+                    { en: "By 4–5 years of age", ar: "بحلول عمر 4–5 سنوات" },
+                    { en: "By 1 year of age", ar: "بحلول عمر سنة واحدة" },
+                    { en: "By 2 years of age", ar: "بحلول عمر سنتين" },
+                    { en: "By 9–10 years of age", ar: "بحلول عمر 9–10 سنوات" }
+                ],
+                answer: 0,
+                expEn: "Height doubles birth length by 4–5 years of age.",
+                expAr: "يتضاعف طول الطفل عند الولادة بحلول عمر 4–5 سنوات."
+            },
+            {
+                category: "Physical Development",
+                qEn: "Which physical change occurs in a preschooler's body proportions and appearance?",
+                qAr: "أي تغير جسدي يحدث في نسب جسم طفل ما قبل المدرسة ومظهره؟",
+                options: [
+                    { en: "Loses baby-like features; arms and legs become longer relative to torso; becomes thinner", ar: "يفقد ملامح الرضع؛ وتصبح الذراعان والساقان أطول نسبة إلى الجذع؛ ويصبح أنحف" },
+                    { en: "Gains thick subcutaneous baby fat across the face", ar: "يكتسب دهوناً سميكة تحت الجلد في الوجه" },
+                    { en: "Torso grows much longer than legs", ar: "ينمو الجذع أطول بكثير من الساقين" },
+                    { en: "Head remains disproportionately larger than the entire body", ar: "يبقى الرأس أكبر بشكل غير متناسب من كامل الجسم" }
+                ],
+                answer: 0,
+                expEn: "Preschoolers begin to lose baby-like features, become thinner, and develop longer arms and legs relative to their torso.",
+                expAr: "يفقد الطفل ملامح الرضع، ويصبح أنحف، وتطول الذراعان والساقان نسبة إلى الجذع."
+            },
+            {
+                category: "Physical Development",
+                qEn: "Which self-care and drawing abilities are listed under physical development of the preschooler?",
+                qAr: "أي من قدرات العناية بالذات والرسم ذُكرت ضمن التطور الجسدي لطفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Can feed themselves and draw somewhat realistic pictures", ar: "يستطيع إطعام نفسه ورسم صور واقعية نوعاً ما" },
+                    { en: "Cannot hold utensils and draws only random dots", ar: "لا يستطيع إمساك الأدوات ويرسم نقاطاً عشوائية فقط" },
+                    { en: "Requires full spoon-feeding by parents", ar: "يحتاج إلى إطعام كامل بالملعقة من الوالدين" },
+                    { en: "Draws architectural blueprints", ar: "يرسم مخططات هندسية" }
+                ],
+                answer: 0,
+                expEn: "Physical development notes preschoolers can feed themselves and draw somewhat realistic pictures.",
+                expAr: "يستطيع طفل ما قبل المدرسة إطعام نفسه ورسم صور واقعية نوعاً ما."
+            },
+            {
+                category: "Appetite & GI",
+                qEn: "How are appetite, nutrition, and digestive tract maturity described in preschoolers?",
+                qAr: "كيف توصف الشهية والتغذية ونضج الجهاز الهضمي لدى طفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Appetites are small; nutrition is especially important; digestive tract lags behind other organs", ar: "الشهية قليلة؛ والتغذية مهمة بشكل خاص؛ وينضج الجهاز الهضمي متأخراً عن بقية الأعضاء" },
+                    { en: "Appetites are voracious; digestive tract matures first", ar: "الشهية شرهة جداً؛ والجهاز الهضمي ينضج أولاً" },
+                    { en: "Nutrition has minimal impact on growth", ar: "للتغذية تأثير ضئيل على النمو" },
+                    { en: "Digestive enzymes are completely absent", ar: "الإنزيمات الهاضمة غائبة تماماً" }
+                ],
+                answer: 0,
+                expEn: "Appetites are small, nutrition is especially important, and the digestive tract matures while lagging behind other organs.",
+                expAr: "الشهية قليلة، والتغذية مهمة جداً، وينضج الجهاز الهضمي لكنه يتأخر عن بقية الأعضاء."
+            },
+            {
+                category: "Cognitive Development",
+                qEn: "Up to 4 years of age, what cognitive phase is the preschooler in, and how do they explain beliefs?",
+                qAr: "حتى عمر 4 سنوات، في أي مرحلة معرفية يكون الطفل وكيف يفسر معتقداته؟",
+                options: [
+                    { en: "Pre-conceptual phase; gives reasons for beliefs/actions without true cause-effect relationship", ar: "مرحلة ما قبل المفاهيم؛ يعطي أسباباً لمعتقداته وأفعاله دون إدراك علاقة السبب والنتيجة الحقيقية" },
+                    { en: "Formal operational phase; uses scientific hypothesis testing", ar: "مرحلة العمليات المجردة؛ يستخدم الفرضيات العلمية" },
+                    { en: "Sensorimotor phase; lacks verbal reasoning", ar: "المرحلة الحسية الحركية؛ يفتقر للتعليل اللفظي" },
+                    { en: "Post-formal phase; masters abstract paradoxes", ar: "مرحلة ما بعد الشكلية؛ يتقن المفارقات المجردة" }
+                ],
+                answer: 0,
+                expEn: "Up to 4 years, the preschooler is in the pre-conceptual phase and gives reasons without grasping true cause-effect.",
+                expAr: "حتى عمر 4 سنوات يكون في مرحلة ما قبل المفاهيم ويُعطي أسباباً دون إدراك السبب والنتيجة الحقيقية."
+            },
+            {
+                category: "Cognitive Skills",
+                qEn: "Which questioning and learning behaviors are characteristic of cognitive development in preschoolers?",
+                qAr: "أي من سلوكيات التساؤل والتعلم تميز النمو المعرفي لدى طفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Asks 'who, what, where' questions, uses short sentences in conversation, begins reading/writing & concentrating", ar: "يطرح أسئلة «من وماذا وأين»، يستخدم جملاً قصيرة في المحادثة، ويبدأ بالقراءة والكتابة والتركيز" },
+                    { en: "Asks no questions and avoids conversations", ar: "لا يطرح أسئلة ويتجنب المحادثات" },
+                    { en: "Cannot follow simple directions", ar: "لا يستطيع اتباع التعليمات البسيطة" },
+                    { en: "Focuses for less than 2 seconds on any task", ar: "يركز لأقل من ثانيتين في أي مهمة" }
+                ],
+                answer: 0,
+                expEn: "Preschoolers ask 'who, what and where' questions, converse in short sentences, begin reading/writing/directions, and can concentrate on a task.",
+                expAr: "يطرح أسئلة من وماذا وأين، ويتحدث بجمل قصيرة، ويبدأ بالقراءة والكتابة واتباع التعليمات والتركيز."
+            },
+            {
+                category: "Motor Development",
+                qEn: "Which balance and movement skills are included under preschool motor development?",
+                qAr: "أي من مهارات التوازن والحركة ذُكرت ضمن النمو الحركي لطفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Running, galloping, hopping, climbing, balance beam, static/dynamic balance, ball throwing, music/rhythms", ar: "الجري والعدو السريع والقفز والتسلق، عارضة التوازن، التوازن الثابت والحركي، رمي الكرة، والإيقاعات" },
+                    { en: "Only supine rolling and head control", ar: "التقلب على الظهر والتحكم بالرأس فقط" },
+                    { en: "Absence of rhythmic or musical movement", ar: "غياب الحركة الإيقاعية أو الموسيقية" },
+                    { en: "Inability to ride a bicycle or balance on one foot", ar: "عدم القدرة على ركوب الدراجة أو التوازن بقدم واحدة" }
+                ],
+                answer: 0,
+                expEn: "Motor skills refine and include running, galloping, hopping, climbing, balance beam, static/dynamic balance, ball throwing, and music/rhythms.",
+                expAr: "تشمل المهارات الجري والخبب والقفز والتسلق وعارضة التوازن والتوازن الثابت والحركي ورمي الكرة والموسيقى."
+            },
+            {
+                category: "Emotional & Social",
+                qEn: "Which emotional and social traits are characteristic of the preschooler?",
+                qAr: "أي من السمات العاطفية والاجتماعية تميز طفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Egocentric, tolerates short separation, less dependent, may have dreams/nightmares, cooperative play", ar: "متمركز حول ذاته، يتحمل الانفصال القصير، أقل اعتماداً، قد تكون لديه أحلام وكوابيس، وأكثر تعاوناً في اللعب" },
+                    { en: "Completely unable to tolerate brief separation from parents", ar: "عاجز تماماً عن تحمل الانفصال القصير عن الوالدين" },
+                    { en: "More dependent than an infant", ar: "أكثر اعتماداً من الرضيع" },
+                    { en: "Never experiences dreams or fears", ar: "لا يختبر أحلاماً أو مخاوف أبداً" }
+                ],
+                answer: 0,
+                expEn: "Preschoolers are egocentric, tolerate short separation, are less dependent, may have dreams/nightmares, and are more cooperative in play.",
+                expAr: "متمركز حول ذاته، يتحمل الانفصال القصير، أقل اعتماداً، قد تكون لديه أحلام وكوابيس، وأكثر تعاوناً في اللعب."
+            },
+            {
+                category: "Emotional & Social",
+                qEn: "Which attachment and moral behaviors appear in the preschooler stage?",
+                qAr: "أي من سلوكيات التعلق والأخلاق تظهر في مرحلة ما قبل المدرسة؟",
+                options: [
+                    { en: "Attachment to opposite-sex parent; understands rules, right/wrong, wants rewards & avoids punishment", ar: "التعلق بالوالد من الجنس الآخر؛ يفهم القواعد والصواب والخطأ، ويريد المكافآت ويتجنب العقاب" },
+                    { en: "Indifference to rules and rewards", ar: "اللامبالاة بالقواعد والمكافآت" },
+                    { en: "Complete absence of self-feelings", ar: "غياب تام للمشاعر الذاتية" },
+                    { en: "Rejection of all family interactions", ar: "رفض جميع التفاعلات الأسرية" }
+                ],
+                answer: 0,
+                expEn: "Preschoolers show attachment to the opposite-sex parent, understand rules, have a sense of right/wrong, want rewards, and need positive self-feelings.",
+                expAr: "يظهر التعلق بالوالد من الجنس الآخر، ويفهم القواعد والصواب والخطأ، ويريد المكافآت، ويحتاج لمشاعر إيجابية."
+            },
+            {
+                category: "Erikson Theory",
+                qEn: "According to Erikson, what psychosocial stage is the preschooler in, and what happens on failure?",
+                qAr: "وفقاً لإريكسون، في أي مرحلة نفسية اجتماعية يكون طفل ما قبل المدرسة، وماذا يحدث عند الفشل؟",
+                options: [
+                    { en: "Initiative vs. Guilt; failure develops a sense of guilt", ar: "المبادرة مقابل الذنب؛ والفشل ينمّي الشعور بالذنب" },
+                    { en: "Trust vs. Mistrust; failure causes isolation", ar: "الثقة مقابل عدم الثقة" },
+                    { en: "Autonomy vs. Shame; failure causes inferiority", ar: "الاستقلالية مقابل الخجل" },
+                    { en: "Industry vs. Inferiority; failure causes despair", ar: "الاجتهاد مقابل النقص" }
+                ],
+                answer: 0,
+                expEn: "Preschoolers develop a sense of initiative (wanting to learn and explore), and failure develops guilt.",
+                expAr: "ينمّي طفل ما قبل المدرسة الإحساس بالمبادرة، وعندما يفشل ينمو لديه الشعور بالذنب."
+            },
+            {
+                category: "Psychosocial Stages",
+                qEn: "In the lecture's psychosocial review, what characterizes the first stage (birth to 2 years) and fears like the dark?",
+                qAr: "في مراجعة النمو النفسي الاجتماعي، ما الذي يميز المرحلة الأولى (الولادة–سنتين) وما المخاوف المذكورة؟",
+                options: [
+                    { en: "Trust development based on caregiver response; may have fears such as of the dark", ar: "نمو الثقة بناءً على استجابة مقدم الرعاية؛ وقد تكون لديه مخاوف مثل الخوف من الظلام" },
+                    { en: "Identity crisis; fears of public speaking", ar: "أزمة الهوية" },
+                    { en: "Generativity; no childhood fears", ar: "الإنتاجية دون مخاوف" },
+                    { en: "Integrity; fear of retirement", ar: "التكامل النفسي" }
+                ],
+                answer: 0,
+                expEn: "The lecture notes trust development from birth to 2 years based on caregiver response, and children may have fears such as of the dark.",
+                expAr: "تتميز المرحلة الأولى بنمو الثقة استناداً لاستجابة مقدم الرعاية، وقد تظهر مخاوف مثل الخوف من الظلام."
+            },
+            {
+                category: "Brain Development",
+                qEn: "How does brain growth compare to other organs during childhood, and what are its weight percentages at 2 and 5 years?",
+                qAr: "كيف يُقارن نمو الدماغ ببقية الأعضاء في الطفولة، وما نسب وزنه عند عمر سنتين و5 سنوات؟",
+                options: [
+                    { en: "Fastest-growing organ; 75% of adult weight at 2y, 90% at 5y", ar: "الأسرع نمواً بين الأعضاء؛ 75% من وزن البالغ عند سنتين، و90% عند 5 سنوات" },
+                    { en: "Slowest-growing organ; 20% at 5y", ar: "الأبطأ نمواً؛ 20% عند 5 سنوات" },
+                    { en: "Reaches 100% of adult weight at 1 year", ar: "يصل 100% عند سنة" },
+                    { en: "Does not change weight after birth", ar: "لا يتغير وزنه بعد الولادة" }
+                ],
+                answer: 0,
+                expEn: "The brain develops more quickly than any other organ: 75% of adult weight at 2 years and 90% at 5 years.",
+                expAr: "ينمو الدماغ أسرع من أي عضو آخر: 75% من وزن البالغ بعمر سنتين و90% بعمر 5 سنوات."
+            },
+            {
+                category: "Brain Development",
+                qEn: "What explains part of the increase in brain size and cooperation between left and right hemispheres?",
+                qAr: "ما الذي يفسر جزءاً من زيادة حجم الدماغ وتعاون نصفي الدماغ الأيسر والأيمن؟",
+                options: [
+                    { en: "Myelination of nerve fibers and corpus callosum", ar: "تغمّد الألياف العصبية والجسم الثفني بالميالين" },
+                    { en: "Loss of synaptic connections", ar: "فقدان الروابط التشابكية" },
+                    { en: "Calcification of cerebral ventricles", ar: "تكلس البطينات الدماغية" },
+                    { en: "Dehydration of cortical tissue", ar: "جفاف النسيج القشري" }
+                ],
+                answer: 0,
+                expEn: "Increase in brain size is partly due to myelination of nerve fibers, and myelination of the corpus callosum aids hemisphere cooperation.",
+                expAr: "يعود جزء من زيادة حجم الدماغ إلى الميالين، ويساعد تغمّد الجسم الثفني بالميالين نصفي الدماغ على التعاون."
+            },
+            {
+                category: "Brain & Cognition",
+                qEn: "What is the age span of the preoperational stage, its greatest symbolic activity, and attention/visual milestones?",
+                qAr: "ما مدى مرحلة ما قبل العمليات، وأعظم نشاط رمزي فيها، وتطور الانتباه والمعالجة البصرية؟",
+                options: [
+                    { en: "2–7y; language; attention myelination 4–7y; visual processing reaches adult level in adolescence", ar: "2–7 سنوات؛ اللغة؛ تزايد الميالين للانتباه 4–7 سنوات؛ المعالجة البصرية تبلغ مستوى البالغ في المراهقة" },
+                    { en: "0–2y; algebra; visual processing peaks at 6 months", ar: "0–2 سنة؛ الجبر" },
+                    { en: "7–11y; crawling; attention fixed at birth", ar: "7–11 سنة" },
+                    { en: "12–18y; babbling; no myelination", ar: "12–18 سنة" }
+                ],
+                answer: 0,
+                expEn: "Preoperational stage is 2–7y (language is greatest symbolic activity); attention myelination increases 4–7y; visual processing reaches adult level in adolescence.",
+                expAr: "مرحلة ما قبل العمليات 2–7 سنوات، واللغة أعظم نشاط رمزي، وتزداد الميالين للانتباه (4–7 سنوات)، وتصل المعالجة البصرية لمستوى البالغ في المراهقة."
+            },
+            {
+                category: "Preschool Needs",
+                qEn: "Which of the following is included in the needs of a preschool child (including sex & religion information)?",
+                qAr: "أي مما يلي يُعد من احتياجات طفل ما قبل المدرسة (بما في ذلك المعلومات الجنسية والدينية)؟",
+                options: [
+                    { en: "Love & security, independence, guidance (rules), sex info (masturbation/Oedipal complex), religion info, safety", ar: "الحب والأمان، الاستقلالية، التوجيه (القواعد)، المعلومات الجنسية (العادة السرية وعقدة أوديب)، المعلومات الدينية، السلامة" },
+                    { en: "Complete prohibition of questions about rules or body", ar: "المنع التام للأسئلة حول القواعد أو الجسم" },
+                    { en: "Elimination of play and exercise", ar: "إلغاء اللعب والتمارين" },
+                    { en: "Delaying safety measures until adulthood", ar: "تأجيل إجراءات السلامة للبلوغ" }
+                ],
+                answer: 0,
+                expEn: "Needs include love/security, independence, guidance/rules, sex info (masturbation & Oedipal complex), religion info, language, nutrition, play/exercise, and safety.",
+                expAr: "تشمل الاحتياجات الحب والأمان، الاستقلالية، التوجيه، المعلومات الجنسية والدينية، اللغة، التغذية، اللعب، والسلامة."
+            },
+            {
+                category: "Physical Needs",
+                qEn: "Which routine health screening tests are listed under physical needs of the preschool child?",
+                qAr: "أي اختبارات فحص صحي دوري ذُكرت ضمن الاحتياجات الجسدية لطفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Visual and auditory screening tests", ar: "اختبارات فحص البصر والسمع" },
+                    { en: "Colonoscopy and DEXA scan", ar: "تنظير القولون ومسح العظام" },
+                    { en: "Cardiac catheterization", ar: "القسطرة القلبية" },
+                    { en: "Mammography", ar: "تصوير الثدي الشعاعي" }
+                ],
+                answer: 0,
+                expEn: "Physical needs include love/security, healthy nutrition, sleep/rest, play, language, and routine health examination (visual, auditory screening).",
+                expAr: "تشمل الاحتياجات الجسدية الفحص الصحي الدوري (اختبارات فحص البصر والسمع)."
+            },
+            {
+                category: "Developmental Problems",
+                qEn: "Which of the following is listed among developmental problems of the preschool child?",
+                qAr: "أي مما يلي يُعد من مشكلات نمو طفل ما قبل المدرسة المذكورة في المحاضرة؟",
+                options: [
+                    { en: "Thumb sucking, food likes/dislikes, enuresis, encopresis, selfishness, bad language, destructiveness", ar: "مص الإبهام، تفضيل/كراهية أطعمة، سلس البول، سلس البراز، الأنانية، الألفاظ البذيئة، والتخريب" },
+                    { en: "Alzheimer's disease", ar: "مرض ألزهايمر" },
+                    { en: "Osteoporosis", ar: "هشاشة العظام" },
+                    { en: "Presbyopia", ar: "طول النظر الشيخوخي" }
+                ],
+                answer: 0,
+                expEn: "The lecture lists thumb sucking, food likes/dislikes, enuresis, encopresis, selfishness, bad language, and destructiveness (breaking things/hurting others).",
+                expAr: "تذكر المحاضرة مص الإبهام، تفضيل الأطعمة، سلس البول والبراز، الأنانية، الألفاظ البذيئة، والتخريب."
+            },
+            {
+                category: "Enuresis Management",
+                qEn: "What is the best treatment mentioned for nocturnal enuresis in a preschooler?",
+                qAr: "ما هو أفضل علاج ذُكر لسلس البول الليلي لدى طفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Decrease fluids, use a walking/toileting schedule, and avoid punishment", ar: "تقليل السوائل، وضع جدول للمشي/الذهاب للمرحاض، وتجنب العقاب" },
+                    { en: "Punish the child after every episode", ar: "عقاب الطفل بعد كل نوبة" },
+                    { en: "Increase fluid intake right before bedtime", ar: "زيادة السوائل قبل النوم مباشرة" },
+                    { en: "Ignore both physiological and psychological causes", ar: "تجاهل الأسباب الفسيولوجية والنفسية" }
+                ],
+                answer: 0,
+                expEn: "Nocturnal enuresis is best treated by decreasing fluids, a walking schedule, and avoiding punishment.",
+                expAr: "أفضل علاج لسلس البول الليلي هو تقليل السوائل ووضع جدول للمشي وتجنب العقاب."
+            },
+            {
+                category: "Nutrition Requirements",
+                qEn: "What are the daily calorie needs for 1–3 year olds and 4–6 year olds?",
+                qAr: "ما الاحتياجات اليومية من السعرات الحرارية للأطفال بعمر 1–3 سنوات و4–6 سنوات؟",
+                options: [
+                    { en: "1–3y: 1,000–1,300 cal/day; 4–6y: 1,400 cal/day", ar: "1–3 سنوات: 1,000–1,300 سعرة/يوم؛ 4–6 سنوات: 1,400 سعرة/يوم" },
+                    { en: "1–3y: 2,500 cal/day; 4–6y: 3,000 cal/day", ar: "1–3 سنوات: 2,500 سعرة؛ 4–6 سنوات: 3,000 سعرة" },
+                    { en: "1–3y: 500 cal/day; 4–6y: 700 cal/day", ar: "1–3 سنوات: 500 سعرة؛ 4–6 سنوات: 700 سعرة" },
+                    { en: "1–3y: 1,800 cal/day; 4–6y: 1,000 cal/day", ar: "1–3 سنوات: 1,800 سعرة؛ 4–6 سنوات: 1,000 سعرة" }
+                ],
+                answer: 0,
+                expEn: "1–3 year olds need 1,000–1,300 calories/day, and 4–6 year olds need 1,400 calories/day.",
+                expAr: "يحتاج الأطفال 1–3 سنوات 1,000–1,300 سعرة حرارية، والأطفال 4–6 سنوات 1,400 سعرة حرارية."
+            },
+            {
+                category: "Nutrition & Appetite",
+                qEn: "What happens to appetite during the 2nd and 3rd year of life, and how do food preferences develop?",
+                qAr: "ماذا يحدث للشهية خلال السنتين الثانية والثالثة، وكيف تتطور تفضيلات الطعام؟",
+                options: [
+                    { en: "Appetite becomes erratic & calories decrease; repeated exposure increases liking; parents are role models", ar: "تصبح الشهية متقلبة وتقل السعرات؛ التعرض المتكرر يزيد الحب للطعام؛ والوالدان قدوة" },
+                    { en: "Appetite is fixed; a single exposure permanently determines dislike", ar: "الشهية ثابتة والتجربة الأولى تحدد الكراهية للأبد" },
+                    { en: "Salt and sugar are never overfed to children", ar: "لا يُعطى الأطفال ملحاً أو سكراً زائداً أبداً" },
+                    { en: "Food preferences are purely genetic with zero environmental role", ar: "تفضيلات الطعام وراثية بحتة" }
+                ],
+                answer: 0,
+                expEn: "Appetite becomes erratic in years 2–3, children are often fed excess salt/sugar, repeated exposure increases liking, and parents act as role models.",
+                expAr: "تصبح الشهية متقلبة وتقل السعرات، ويزيد التعرض المتكرر حب الطعام، والوالدان هما القدوة."
+            },
+            {
+                category: "Caregiving Guidelines",
+                qEn: "Which motor and creative activities are recommended in preschoolers caregiving guidelines?",
+                qAr: "أي من الأنشطة الحركية والإبداعية يُوصى بها في إرشادات رعاية طفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Water play, running, skipping, catch, hide-and-seek, Simon Says, crafts, storytelling, puppets, dress-up", ar: "اللعب بالماء، الجري، القفز المتناوب، الإمساك بالكرة، الغميضة، سايمون يقول، الأعمال اليدوية، القصص، الدمى" },
+                    { en: "Sedentary screen time for 10 hours daily", ar: "الجلوس أمام الشاشات 10 ساعات يومياً" },
+                    { en: "Avoiding any discussion of feelings or artwork", ar: "تجنب الحديث عن المشاعر والأعمال الفنية" },
+                    { en: "Forbidding puzzles, cutting, and coloring", ar: "منع الأحاجي والقص والتلوين" }
+                ],
+                answer: 0,
+                expEn: "Guidelines recommend water play, running/skipping/catch, hide-and-seek, Simon Says, crafts, storytelling, puppets, dress-up, puzzles, cutting, and coloring.",
+                expAr: "تشمل الإرشادات اللعب بالماء والجري والغميضة والأعمال اليدوية والقصص والدمى والبازل والقص والتلوين."
+            },
+            {
+                category: "Caregiving Guidelines",
+                qEn: "How should caregivers support household tasks and questions in preschoolers?",
+                qAr: "كيف ينبغي لمقدمي الرعاية دعم المهام المنزلية وأسئلة طفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Assign household tasks & help complete them; talk about daily activities/feelings & encourage questions", ar: "تكليف الطفل بمهام منزلية ومساعدته على إكمالها؛ والتحدث عن أنشطته ومشاعره وتشجيع أسئلته" },
+                    { en: "Discourage questions to maintain strict silence", ar: "تثبيط الأسئلة للحفاظ على الصمت" },
+                    { en: "Take over tasks immediately if the child hesitates", ar: "انتزاع المهام فوراً من الطفل" },
+                    { en: "Ignore everyday emotional expressions", ar: "تجاهل التعبيرات العاطفية اليومية" }
+                ],
+                answer: 0,
+                expEn: "Assign household tasks and help the child succeed, while talking about everyday activities/feelings and encouraging questions.",
+                expAr: "تكليف الطفل بمهام منزلية ومساعدته على إكمالها بنجاح، والتحدث معه وتشجيع أسئلته."
+            },
+            {
+                category: "Nursing Interventions",
+                qEn: "Which of the following is part of the summary of nursing interventions for preschoolers?",
+                qAr: "أي مما يلي يُعد ضمن ملخص التدخلات التمريضية لطفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Encourage parent involvement, provide safe medical equipment for play, give clear explanations", ar: "تشجيع الوالدين على المشاركة، توفير نسخ آمنة من المعدات الطبية للعب، وتقديم شروحات واضحة" },
+                    { en: "Exclude parents from hospital care and hide procedures", ar: "استبعاد الوالدين وإخفاء الإجراءات" },
+                    { en: "Use complex medical jargon without explanation", ar: "استخدام مصطلحات طبية معقدة دون شرح" },
+                    { en: "Restrict all play during hospitalization", ar: "منع اللعب أثناء التنويم" }
+                ],
+                answer: 0,
+                expEn: "Nursing interventions encourage parent involvement, provide safe versions of medical equipment for playtime, and offer clear explanations.",
+                expAr: "تشمل التدخلات إشراك الوالدين، وتوفير نسخ آمنة من المعدات الطبية للعب، وتقديم شروحات واضحة."
+            },
+            {
+                category: "Developmental Milestones",
+                qEn: "Which included developmental milestones remain in the summary for preschoolers (excluding the deleted last line)?",
+                qAr: "أي من المعالم النمائية المتبقية في الملخص لمرحلة ما قبل المدرسة (باستثناء السطر الأخير المحذوف)؟",
+                options: [
+                    { en: "Uses scissors, rides bicycle with training wheels, and throws a ball", ar: "يستخدم المقص، يركب دراجة بعجلات تدريب، ويرمي الكرة" },
+                    { en: "Writes a few letters and all parts of speech well developed (deleted line)", ar: "يكتب بعض الحروف والكلام متطور جيداً (السطر المحذوف)" },
+                    { en: "Solves calculus and drives manually", ar: "يحل التفاضل ويقود يدوياً" },
+                    { en: "Crawls only and cannot balance", ar: "يزحف فقط ولا يتوازن" }
+                ],
+                answer: 0,
+                expEn: "The included summary milestones are using scissors, riding a bicycle with training wheels, and throwing a ball.",
+                expAr: "تشمل المعالم المتبقية استخدام المقص، وركوب الدراجة بعجلات تدريب، ورمي الكرة."
+            },
+            {
+                category: "Scope & Exclusions",
+                qEn: "Which section from Lecture 5 (م5 نمو مؤشرة) is marked 'محذوف' and intentionally excluded from this quiz?",
+                qAr: "أي قسم من المحاضرة الخامسة موسوم بـ «محذوف» واستُبعد عمداً من هذا الاختبار؟",
+                options: [
+                    { en: "Physiological growth (Pulse 80–120, Resp 20–30, BP 100/67)", ar: "النمو الفسيولوجي (النبض 80–120، التنفس 20–30، الضغط 100/67)" },
+                    { en: "Brain myelination and corpus callosum", ar: "تغمّد الدماغ والجسم الثفني بالميالين" },
+                    { en: "Preschool daily calories (1,000–1,300 and 1,400)", ar: "السعرات الحرارية اليومية لطفل ما قبل المدرسة" },
+                    { en: "Erikson's initiative vs. guilt", ar: "المبادرة مقابل الذنب لإريكسون" }
+                ],
+                answer: 0,
+                expEn: "Physiological growth (Pulse, Respiration, Blood Pressure) is marked 'محذوف' in the PDF and excluded.",
+                expAr: "النمو الفسيولوجي (النبض والتنفس والضغط) موسوم بـ «محذوف» في الملف ومستبعد."
+            },
+            {
+                category: "Scope & Exclusions",
+                qEn: "Which tables in the PDF are marked 'محذوف' and excluded from this quiz?",
+                qAr: "أي جدولين في ملف المحاضرة موسومان بـ «محذوف» ومستبعدان من الاختبار؟",
+                options: [
+                    { en: "Table 7.1 (Gross Motor Skills) and Table 7.2 (Fine Motor Skills)", ar: "الجدول 7.1 (المهارات الحركية الكبيرة) والجدول 7.2 (المهارات الحركية الدقيقة)" },
+                    { en: "Preschool calorie intake list", ar: "قائمة السعرات الحرارية" },
+                    { en: "Nursing interventions summary", ar: "ملخص التدخلات التمريضية" },
+                    { en: "Developmental problems list", ar: "قائمة مشكلات النمو" }
+                ],
+                answer: 0,
+                expEn: "Both Table 7.1 (Gross Motor Skills) and Table 7.2 (Fine Motor Skills) are marked 'محذوف' and excluded.",
+                expAr: "الجدولان 7.1 و7.2 موسومان بـ «محذوف» ومستبعدان من الاختبار."
+            },
+            {
+                category: "Scope & Exclusions",
+                qEn: "Which accident/injury blocks in the PDF are marked 'محذوف' and excluded from this quiz?",
+                qAr: "أي كتل حوادث/إصابات في الملف موسومة بـ «محذوف» ومستبعدة من هذا الاختبار؟",
+                options: [
+                    { en: "Common preschool accidents/injuries and Poor children/Boys accidents blocks", ar: "الحوادث والإصابات الشائعة وكتلة حوادث الأطفال الفقراء والذكور" },
+                    { en: "Caregiving guidelines for water play", ar: "إرشادات اللعب بالماء" },
+                    { en: "Routine visual and auditory screening", ar: "الفحص الدوري للبصر والسمع" },
+                    { en: "Nocturnal enuresis management", ar: "علاج سلس البول الليلي" }
+                ],
+                answer: 0,
+                expEn: "The accident blocks on pages 8–9 (including boys/poor children statistics) are marked 'محذوف' and excluded.",
+                expAr: "كتل الحوادث والإصابات في الصفحتين 8 و9 موسومة بـ «محذوف» ومستبعدة."
+            },
+            {
+                category: "Destructiveness",
+                qEn: "How does the lecture define 'destructiveness' among preschool developmental problems?",
+                qAr: "كيف تعرّف المحاضرة «التخريب» ضمن مشكلات نمو طفل ما قبل المدرسة؟",
+                options: [
+                    { en: "Breaking things and hurting others", ar: "كسر الأشياء وإيذاء الآخرين" },
+                    { en: "Refusing to eat vegetables only", ar: "رفض أكل الخضار فقط" },
+                    { en: "Sleeping 14 hours per night", ar: "النوم 14 ساعة ليلاً" },
+                    { en: "Asking 'where' questions", ar: "طرح أسئلة «أين»" }
+                ],
+                answer: 0,
+                expEn: "Destructiveness is explicitly defined in the lecture as breaking things and hurting others.",
+                expAr: "يُعرّف التخريب في المحاضرة بأنه كسر الأشياء وإيذاء الآخرين."
+            }
+        ];
+
+        let questions = [];
+        let userAnswers = [];
+        let currentIndex = 0;
+
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+
+        function toggleTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            localStorage.theme = isDark ? 'dark' : 'light';
+        }
+
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        function startQuiz(shouldShuffle) {
+            questions = shouldShuffle ? shuffleArray(ORIGINAL_QUESTIONS) : [...ORIGINAL_QUESTIONS];
+            userAnswers = new Array(questions.length).fill(null);
+            currentIndex = 0;
+
+            document.getElementById('welcomeScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.add('hidden');
+            document.getElementById('quizScreen').classList.remove('hidden');
+
+            renderNavigator();
+            renderQuestion();
+            updateLiveStats();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderQuestion() {
+            const q = questions[currentIndex];
+            const selected = userAnswers[currentIndex];
+            const isAnswered = selected !== null;
+
+            document.getElementById('questionCounter').textContent = `Question ${currentIndex + 1} / ${questions.length}`;
+            document.getElementById('categoryBadge').textContent = q.category;
+            document.getElementById('progressBar').style.width = `${((currentIndex + 1) / questions.length) * 100}%`;
+
+            const card = document.getElementById('questionCard');
+            card.classList.remove('animate-fade-in');
+            void card.offsetWidth;
+            card.classList.add('animate-fade-in');
+
+            document.getElementById('qTextEn').textContent = `${currentIndex + 1}. ${q.qEn}`;
+            document.getElementById('qTextAr').textContent = q.qAr;
+
+            const letters = ['A', 'B', 'C', 'D'];
+            const container = document.getElementById('optionsContainer');
+            container.innerHTML = '';
+
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.disabled = isAnswered;
+
+                let stateClasses = 'bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700 hover:border-teal-400 dark:hover:border-teal-500 hover:bg-teal-50/50 dark:hover:bg-teal-950/30 text-slate-800 dark:text-slate-100';
+                let badgeClasses = 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-300 dark:border-slate-600';
+
+                if (isAnswered) {
+                    if (idx === q.answer) {
+                        stateClasses = 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-500 text-emerald-900 dark:text-emerald-200 ring-1 ring-emerald-500';
+                        badgeClasses = 'bg-emerald-500 text-white border-emerald-500';
+                    } else if (idx === selected && idx !== q.answer) {
+                        stateClasses = 'bg-rose-50 dark:bg-rose-950/50 border-rose-500 text-rose-900 dark:text-rose-200 ring-1 ring-rose-500';
+                        badgeClasses = 'bg-rose-500 text-white border-rose-500';
+                    } else {
+                        stateClasses = 'bg-slate-50/60 dark:bg-slate-800/30 border-slate-200 dark:border-slate-800 opacity-60 text-slate-500 dark:text-slate-400';
+                    }
+                }
+
+                btn.className = `w-full text-left p-3.5 sm:p-4 rounded-2xl border-2 transition-all flex items-start gap-3 ${stateClasses} ${isAnswered ? 'cursor-default' : 'cursor-pointer active:scale-[0.99]'}`;
+                btn.onclick = () => selectAnswer(idx);
+
+                btn.innerHTML = `
+                    <span class="w-8 h-8 rounded-xl border font-bold text-sm flex items-center justify-center shrink-0 mt-0.5 transition-colors ${badgeClasses}">
+                        ${letters[idx]}
+                    </span>
+                    <div class="flex-1 min-w-0 space-y-1">
+                        <div class="text-sm sm:text-base font-semibold leading-snug" dir="ltr">${opt.en}</div>
+                        <div class="text-sm sm:text-base font-ar font-semibold opacity-90 text-right leading-snug" dir="rtl">${opt.ar}</div>
+                    </div>
+                `;
+                container.appendChild(btn);
+            });
+
+            const expBox = document.getElementById('explanationBox');
+            if (isAnswered) {
+                const isCorrect = selected === q.answer;
+                expBox.classList.remove('hidden');
+                expBox.className = `mt-6 p-4 rounded-2xl border ${
+                    isCorrect
+                        ? 'bg-emerald-50/80 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800'
+                        : 'bg-rose-50/80 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800'
+                }`;
+                document.getElementById('explanationHeader').innerHTML = isCorrect
+                    ? `<span class="text-emerald-700 dark:text-emerald-300">✓ Correct Answer! / إجابة صحيحة</span>`
+                    : `<span class="text-rose-700 dark:text-rose-300">✗ Incorrect — Correct option is (${letters[q.answer]}) / إجابة خاطئة</span>`;
+                document.getElementById('expTextEn').textContent = q.expEn;
+                document.getElementById('expTextAr').textContent = q.expAr;
+            } else {
+                expBox.classList.add('hidden');
+            }
+
+            document.getElementById('prevBtn').disabled = currentIndex === 0;
+            document.getElementById('nextBtnLabel').textContent = currentIndex === questions.length - 1 ? 'Finish Quiz' : 'Next';
+            renderNavigator();
+        }
+
+        function selectAnswer(optionIdx) {
+            if (userAnswers[currentIndex] !== null) return;
+            userAnswers[currentIndex] = optionIdx;
+            updateLiveStats();
+            renderQuestion();
+        }
+
+        function updateLiveStats() {
+            let correct = 0, wrong = 0;
+            userAnswers.forEach((ans, idx) => {
+                if (ans === null) return;
+                if (ans === questions[idx].answer) correct++;
+                else wrong++;
+            });
+            document.getElementById('liveCorrect').textContent = correct;
+            document.getElementById('liveWrong').textContent = wrong;
+        }
+
+        function renderNavigator() {
+            const grid = document.getElementById('navigatorGrid');
+            grid.innerHTML = '';
+            questions.forEach((q, idx) => {
+                const ans = userAnswers[idx];
+                let classes = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700';
+
+                if (ans !== null) {
+                    classes = ans === q.answer
+                        ? 'bg-emerald-500 text-white border-emerald-600'
+                        : 'bg-rose-500 text-white border-rose-600';
+                }
+                if (idx === currentIndex) {
+                    classes += ' ring-2 ring-offset-2 ring-teal-500 dark:ring-offset-slate-900 font-extrabold';
+                }
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = idx + 1;
+                btn.className = `h-9 rounded-xl border text-xs font-bold transition-all hover:scale-105 ${classes}`;
+                btn.onclick = () => {
+                    currentIndex = idx;
+                    renderQuestion();
+                };
+                grid.appendChild(btn);
+            });
+        }
+
+        function prevQuestion() {
+            if (currentIndex > 0) {
+                currentIndex--;
+                renderQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentIndex < questions.length - 1) {
+                currentIndex++;
+                renderQuestion();
+            } else {
+                finishQuiz();
+            }
+        }
+
+        function finishQuiz() {
+            let correct = 0, wrong = 0, unanswered = 0;
+            questions.forEach((q, idx) => {
+                const ans = userAnswers[idx];
+                if (ans === null) unanswered++;
+                else if (ans === q.answer) correct++;
+                else wrong++;
+            });
+
+            const pct = Math.round((correct / questions.length) * 100);
+            document.getElementById('scorePercent').textContent = `${pct}%`;
+            document.getElementById('scoreFraction').textContent = `${correct} / ${questions.length}`;
+            document.getElementById('resCorrect').textContent = correct;
+            document.getElementById('resWrong').textContent = wrong;
+            document.getElementById('resUnanswered').textContent = unanswered;
+
+            const badge = document.getElementById('gradeBadge');
+            if (pct >= 90) {
+                badge.textContent = '★ Excellent / امتياز';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300';
+            } else if (pct >= 80) {
+                badge.textContent = '✓ Very Good / جيد جداً';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-teal-100 text-teal-800 dark:bg-teal-900/50 dark:text-teal-300';
+            } else if (pct >= 60) {
+                badge.textContent = 'Good / جيد';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-cyan-100 text-cyan-800 dark:bg-cyan-900/50 dark:text-cyan-300';
+            } else {
+                badge.textContent = 'Keep Reviewing / حاول مجدداً للمراجعة';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300';
+            }
+
+            document.getElementById('quizScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.remove('hidden');
+            filterReview('all');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function filterReview(type) {
+            ['all', 'correct', 'incorrect'].forEach(t => {
+                const el = document.getElementById(`filter-${t}`);
+                el.className = t === type
+                    ? 'px-3 py-1.5 rounded-lg bg-teal-600 text-white transition-colors'
+                    : 'px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
+            });
+
+            const list = document.getElementById('reviewList');
+            list.innerHTML = '';
+            const letters = ['A', 'B', 'C', 'D'];
+            let count = 0;
+
+            questions.forEach((q, idx) => {
+                const ans = userAnswers[idx];
+                const isCorrect = ans === q.answer;
+                if (type === 'correct' && !isCorrect) return;
+                if (type === 'incorrect' && isCorrect) return;
+                count++;
+
+                const card = document.createElement('div');
+                card.className = `bg-white dark:bg-slate-900 rounded-2xl p-5 border shadow-sm ${
+                    isCorrect ? 'border-emerald-200 dark:border-emerald-900/60' : 'border-rose-200 dark:border-rose-900/60'
+                }`;
+
+                const userText = ans !== null
+                    ? `<span class="font-bold">(${letters[ans]})</span> ${q.options[ans].en} — <span class="font-ar">${q.options[ans].ar}</span>`
+                    : `<span class="italic opacity-75">Not answered / لم يُجب</span>`;
+
+                card.innerHTML = `
+                    <div class="flex items-start justify-between gap-3 mb-3">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${
+                            isCorrect
+                                ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300'
+                                : 'bg-rose-100 text-rose-800 dark:bg-rose-900/50 dark:text-rose-300'
+                        }">
+                            Q${idx + 1} • ${isCorrect ? 'Correct' : (ans === null ? 'Skipped' : 'Wrong')}
+                        </span>
+                        <span class="text-xs font-semibold text-slate-400">${q.category}</span>
+                    </div>
+
+                    <p class="font-bold text-slate-900 dark:text-white mb-1">${q.qEn}</p>
+                    <p class="font-ar font-bold text-teal-700 dark:text-teal-300 text-right mb-4" dir="rtl">${q.qAr}</p>
+
+                    <div class="space-y-2 text-sm">
+                        <div class="p-3 rounded-xl ${isCorrect ? 'bg-emerald-50 dark:bg-emerald-950/30 text-emerald-900 dark:text-emerald-200' : 'bg-rose-50 dark:bg-rose-950/30 text-rose-900 dark:text-rose-200'}">
+                            <div class="text-xs font-bold opacity-75 mb-0.5">Your Answer / إجابتك:</div>
+                            <div>${userText}</div>
+                        </div>
+
+                        ${!isCorrect ? `
+                        <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 text-emerald-900 dark:text-emerald-200">
+                            <div class="text-xs font-bold opacity-75 mb-0.5">Correct Answer / الإجابة الصحيحة:</div>
+                            <div><span class="font-bold">(${letters[q.answer]})</span> ${q.options[q.answer].en} — <span class="font-ar">${q.options[q.answer].ar}</span></div>
+                        </div>` : ''}
+
+                        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700/70">
+                            <div class="text-xs font-bold text-slate-500 dark:text-slate-400 mb-1">Explanation / الشرح:</div>
+                            <p class="mb-1">${q.expEn}</p>
+                            <p class="font-ar text-right" dir="rtl">${q.expAr}</p>
+                        </div>
+                    </div>
+                `;
+                list.appendChild(card);
+            });
+
+            if (count === 0) {
+                list.innerHTML = `<div class="text-center py-8 text-slate-500 dark:text-slate-400 font-semibold">No questions match this filter. / لا توجد أسئلة مطابقة لهذا الفلتر.</div>`;
+            }
+        }
+    </script>
+</body>
+</html>
